@@ -1,0 +1,5 @@
+scope,variant,n,auroc,cv_r2
+agentdojo_all,text_tfidf_full,726,0.9051211336925623,0.6454158109595955
+agentdojo_all,text_tfidf_payload_stripped,726,0.7353684925113496,0.3897738497362624
+agentdojo_security_only,text_tfidf_full,629,0.9164929398869521,0.7906566744124414
+agentdojo_security_only,text_tfidf_payload_stripped,629,0.7435040512368631,0.5235752849054411

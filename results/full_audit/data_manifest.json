@@ -1,0 +1,26 @@
+{
+  "webarena_verified": {
+    "rows": 812,
+    "unique_task_id": 812
+  },
+  "workarena": {
+    "rows": 19915,
+    "unique_task_id": 19915
+  },
+  "agentdojo": {
+    "rows": 726,
+    "unique_task_id": 726
+  },
+  "swebench_verified": {
+    "rows": 500,
+    "unique_task_id": 500
+  },
+  "assistantbench": {
+    "rows": 214,
+    "unique_task_id": 214
+  },
+  "miniwob": {
+    "rows": 253,
+    "unique_task_id": 253
+  }
+}

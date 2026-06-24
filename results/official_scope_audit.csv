@@ -1,0 +1,7 @@
+dataset,official_reference,unit_of_analysis,rows,official_expected,status
+webarena_verified,WebArena-Verified full split,canonical task,812,812 full; 258 hard subset,matches official full split
+agentdojo,AgentDojo benchmark v1.1.2,97 user tasks + 629 user/injection security cases,726,97 + 629 = 726,matches official v1.1.2
+workarena,WorkArena v0.5.3 package snapshot,L1 top-level config instances + WorkArena++ L2/L3 registry tasks,19915,"current snapshot: 19,233 L1 instances + 682 WorkArena++ tasks; README/paper text reports 19,912 L1 instances",matches current official repo/package snapshot; differs from README text for L1
+swebench_verified,SWE-bench Verified test split,canonical instance,500,500,matches official split
+assistantbench,AssistantBench HF validation+test,task,214,214 = 33 validation + 181 test,matches official dataset
+miniwob,installed BrowserGym/MiniWoB registry,registered environment,253,package snapshot registry count,matches installed package snapshot

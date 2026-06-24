@@ -1,0 +1,13 @@
+x,y,n,spearman,p
+atdi_score,gold_lines,500,0.16,0.0003
+atdi_score,gold_files,500,0.11,0.0139
+atdi_score,gold_hunks,500,0.176,0.0001
+min_required_steps,gold_lines,500,0.244,0.0
+min_required_steps,gold_files,500,0.161,0.0003
+min_required_steps,gold_hunks,500,0.255,0.0
+search_burden,gold_lines,500,0.244,0.0
+search_burden,gold_files,500,0.161,0.0003
+search_burden,gold_hunks,500,0.255,0.0
+failure_rate,gold_lines,500,0.396,0.0
+failure_rate,gold_files,500,0.367,0.0
+failure_rate,gold_hunks,500,0.399,0.0

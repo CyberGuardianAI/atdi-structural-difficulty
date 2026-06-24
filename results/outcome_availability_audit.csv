@@ -1,0 +1,7 @@
+dataset,task_rows,public_task_level_outcomes,outcome_rows,models_or_runs,source,usable_for_rq1_rq2_rq4
+swebench_verified,500,yes,67000,134,SWE-bench/experiments evaluation/verified results.json,yes
+agentdojo,726,yes,27578,71,"ethz-spylab/agentdojo official runs/*.json, benchmark v1.1.2",yes
+webarena_verified,812,no_public_task_level_found,0,0,ServiceNow/webarena-verified provides task/evaluator; BrowserGym leaderboard has aggregate WebArena scores only,no_task_level_labels
+workarena,19915,no_public_task_level_found,0,0,ServiceNow/WorkArena provides tasks; BrowserGym leaderboard has aggregate WorkArena-L1/L2/L3 scores only,no_task_level_labels
+assistantbench,214,no_public_task_level_found,0,0,AssistantBench HF task set; BrowserGym leaderboard has aggregate AssistantBench scores only,no_task_level_labels
+miniwob,253,no_public_task_level_found,0,0,installed BrowserGym/MiniWoB registry; BrowserGym leaderboard has aggregate MiniWoB scores only,no_task_level_labels

@@ -1,0 +1,20 @@
+method,method_family,uses_outcome_labels_for_selection_or_training,n_tasks,spearman_with_failure,kendall_with_failure,hard_task_auc_oriented,cv_r2,cv_rmse,notes
+structural_ridge,supervised_predictor,True,500,,,0.6958476705157164,0.1173780108577015,0.29763976001240916,supervised structural features with linear models
+structural_random_forest,supervised_predictor,True,500,,,0.6818623208291993,0.014643426263124981,0.31448525171965275,supervised structural features with random forests
+structural_gradient_boosting,supervised_predictor,True,500,,,0.668985244136708,-0.037940952396429584,0.32276757398898703,supervised structural features with gradient boosting
+step_count_only,scalar_proxy,False,500,0.29657945022465326,0.21122292051874186,0.6620084017647928,,,
+search_burden_only,scalar_proxy,False,500,0.29657945022465326,0.21122292051874186,0.6620084017647928,,,
+instruction_length_only,scalar_proxy,False,500,0.23722889873896166,0.15997407823142368,0.6438116147009775,,,
+full_atdi,scalar_proxy,False,500,0.24509766267258112,0.1648232445711163,0.6400329315403939,,,
+dependency_depth_only,scalar_proxy,False,500,0.25410019140399537,0.18772814350708084,0.6352726351565303,,,
+unweighted_structural_index,scalar_proxy,False,500,0.23324685051282604,0.1564642822950405,0.6311456376263959,,,
+atdi_without_safety,scalar_proxy,False,500,0.23324685051282604,0.1564642822950405,0.6311456376263959,,,
+memory_burden_only,scalar_proxy,False,500,0.21660093117527127,0.15511727483790688,0.627662493930886,,,
+text_tfidf,supervised_text_predictor,True,500,,,0.586603618247451,0.02313952879623349,0.3131265134207154,controls for textual/template artifacts
+metadata_only,supervised_metadata_predictor,True,500,,,0.5736104367651094,0.017825957740984832,0.31397697446351364,controls for benchmark/domain/family bias
+constraint_count_only,scalar_proxy,False,500,0.08147087730380481,0.05851919780931621,0.5680162968905026,,,
+random_score_control,scalar_proxy,False,500,0.05834061416361433,0.03980765503887381,0.5330265352219713,,,
+safety_exposure_only,scalar_proxy,False,500,,,0.5,,,
+tool_count_only,scalar_proxy,False,500,,,,,,
+read_write_tool_ratio,scalar_proxy,False,500,,,,,,
+branching_factor_only,scalar_proxy,False,500,,,,,,

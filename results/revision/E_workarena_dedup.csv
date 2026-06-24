@@ -1,0 +1,11 @@
+metric,value
+raw_rows,19915
+unique_task_description,11285
+unique_task_family,714
+rows[l1_instance],19233
+unique_desc[l1_instance],10603
+rows[workarena_pp_task],682
+unique_desc[workarena_pp_task],682
+workarena_canonical_unique_desc,11285
+six_benchmark_total_raw,22420
+six_benchmark_total_dedup_workarena,13790

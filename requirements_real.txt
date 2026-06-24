@@ -1,0 +1,6 @@
+datasets>=2.18
+huggingface_hub>=0.22
+gymnasium>=0.29
+tqdm>=4.65
+# Optional benchmark packages. Install only the ones you need and verify versions.
+# pip install webarena-verified browsergym-webarena-verified browsergym-workarena browsergym-miniwob agentdojo swebench miniwob

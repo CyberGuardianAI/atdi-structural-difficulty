@@ -1,0 +1,14 @@
+{
+  "datasets": [
+    "swebench_verified"
+  ],
+  "n_tasks_loaded": 500,
+  "n_feature_rows": 500,
+  "n_result_rows": 67000,
+  "n_prediction_methods": 19,
+  "n_subset_methods": 14,
+  "subset_sizes": "16,32,64,128,256",
+  "random_repeats": 500,
+  "official_subset": null,
+  "seed": 20260519
+}

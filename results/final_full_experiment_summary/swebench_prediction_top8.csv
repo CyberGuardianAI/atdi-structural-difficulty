@@ -1,0 +1,9 @@
+method,method_family,uses_outcome_labels_for_selection_or_training,n_tasks,spearman_with_failure,kendall_with_failure,hard_task_auc_oriented,cv_r2,cv_rmse,notes
+structural_ridge,supervised_predictor,True,500,,,0.6958476705157164,0.1173780108577015,0.2976397600124091,supervised structural features with linear models
+structural_random_forest,supervised_predictor,True,500,,,0.6818623208291993,0.0146434262631249,0.3144852517196527,supervised structural features with random forests
+structural_gradient_boosting,supervised_predictor,True,500,,,0.668985244136708,-0.0379409523964295,0.322767573988987,supervised structural features with gradient boosting
+step_count_only,scalar_proxy,False,500,0.2965794502246532,0.2112229205187418,0.6620084017647928,,,
+search_burden_only,scalar_proxy,False,500,0.2965794502246532,0.2112229205187418,0.6620084017647928,,,
+instruction_length_only,scalar_proxy,False,500,0.2372288987389616,0.1599740782314236,0.6438116147009775,,,
+full_atdi,scalar_proxy,False,500,0.2450976626725811,0.1648232445711163,0.6400329315403939,,,
+dependency_depth_only,scalar_proxy,False,500,0.2541001914039953,0.1877281435070808,0.6352726351565303,,,

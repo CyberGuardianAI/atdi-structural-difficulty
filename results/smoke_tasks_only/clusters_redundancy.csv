@@ -1,0 +1,5 @@
+task_id,benchmark,domain,task_family,atdi_score,difficulty_bin,cluster_id,nearest_neighbor_distance,cluster_size,redundancy_flag
+demo::1,demoagent,web,retrieval,17.744,easy,1,4.585748095784801,2,0
+demo::2,demoagent,web,form,25.415,easy,1,4.585748095784801,2,0
+demo::3,demoagent,code,debug,50.337,medium,0,5.62616872540716,2,0
+demo::4,demoagent,security,tool_use,53.637,medium,0,6.180968647195224,2,0

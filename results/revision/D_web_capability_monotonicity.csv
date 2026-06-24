@@ -1,0 +1,15 @@
+benchmark,model,n_tasks,model_success,spearman_atdi_vs_failure
+assistantbench,GenericAgent-anthropic_claude-3.7-sonnet,33,0.09090909090909091,-0.12182295268211797
+assistantbench,GenericAgent-gpt-4o-2024-11-20,33,0.15151515151515152,-0.3418648130862443
+assistantbench,GenericAgent-meta-llama_Llama-3.3-70B-Instruct,33,0.06060606060606061,-0.240178623459345
+visualwebarena,GenericAgent-Qwen_Qwen2.5-VL-72B-Instruct,100,0.23,-0.10208789842982792
+visualwebarena,GenericAgent-anthropic_claude-3.7-sonnet,100,0.3,-0.030242117954845486
+visualwebarena,GenericAgent-gpt-4o-2024-11-20,100,0.38,0.0688813308178267
+webarena,GenericAgent-Qwen_Qwen2.5-VL-72B-Instruct,100,0.35,0.12518312749934793
+webarena,GenericAgent-anthropic_claude-3.7-sonnet,100,0.52,0.03682660046916751
+webarena,GenericAgent-gpt-4o-2024-11-20,100,0.44,0.06503851968487419
+webarena,GenericAgent-meta-llama_Llama-3.3-70B-Instruct,98,0.22448979591836735,0.11999667443615397
+workarena,GenericAgent-Qwen_Qwen2.5-VL-72B-Instruct,118,0.211864406779661,0.3765403353499298
+workarena,GenericAgent-anthropic_claude-3.7-sonnet,118,0.288135593220339,0.43621675036995783
+workarena,GenericAgent-gpt-4o-2024-11-20,118,0.23728813559322035,0.36870140082337366
+workarena,GenericAgent-meta-llama_Llama-3.3-70B-Instruct,118,0.17796610169491525,0.3319778975524677

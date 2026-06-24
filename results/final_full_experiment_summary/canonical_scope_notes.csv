@@ -1,0 +1,7 @@
+dataset,canonical_scope,rows,extra_note
+webarena_verified,official full split,812,"official hard subset ids=258, unique=258"
+agentdojo,official v1.1.2 cross-product,726,"user_only=97, security_case=629"
+workarena,current official package/repo snapshot,19915,"L1 config instances + WorkArena++ L2/L3 registry tasks; package snapshot differs from README 19,912 L1 claim"
+swebench_verified,official Verified split,500,public SWE-bench experiments converted
+assistantbench,official dataset rows,214,33 validation + 181 test
+miniwob,installed BrowserGym MiniWoB registry,253,registry snapshot full set

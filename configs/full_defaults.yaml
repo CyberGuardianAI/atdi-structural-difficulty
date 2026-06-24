@@ -1,0 +1,17 @@
+# Reference configuration for local full-data experiments.
+datasets:
+  structural: webarena_verified,workarena,agentdojo,swebench_verified,assistantbench,miniwob
+  outcome: swebench_verified
+paths:
+  data_dir: data/full
+  results_root: results/full_pipeline
+  figures_root: figures/full_pipeline
+subset_selection:
+  subset_sizes: [16, 32, 64, 128, 256]
+  random_repeats: 500
+  seed: 20260519
+agentdojo:
+  security_mode: cross_product
+notes:
+  - Structural full coverage is versioned by package/data snapshot.
+  - Outcome validation requires raw_results.csv with task_id,model,success.

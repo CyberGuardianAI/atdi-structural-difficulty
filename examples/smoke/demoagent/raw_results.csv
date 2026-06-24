@@ -1,0 +1,13 @@
+task_id,model,success
+demo::1,agent_a,0
+demo::2,agent_a,1
+demo::3,agent_a,0
+demo::4,agent_a,0
+demo::1,agent_b,1
+demo::2,agent_b,0
+demo::3,agent_b,0
+demo::4,agent_b,0
+demo::1,agent_c,1
+demo::2,agent_c,0
+demo::3,agent_c,0
+demo::4,agent_c,0

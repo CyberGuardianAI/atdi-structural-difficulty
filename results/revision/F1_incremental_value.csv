@@ -1,0 +1,6 @@
+scope,n,auc_text,auc_struct,auc_both,d_auc_struct_over_text,r2_text,r2_struct,r2_both,d_r2_struct_over_text,r2_struct_on_text_residual
+swebench,500,0.587,0.682,0.685,0.098,0.023,0.015,0.116,0.093,-0.038
+agentdojo,726,0.895,0.838,0.89,-0.005,0.645,0.547,0.685,0.04,0.056
+webarena,100,0.554,0.544,0.501,-0.053,0.07,-0.213,-0.091,-0.162,-0.319
+workarena,118,0.868,0.762,0.86,-0.008,0.491,0.12,0.522,0.031,-0.067
+visualwebarena,200,0.678,0.705,0.69,0.011,0.033,0.048,0.051,0.019,-0.375

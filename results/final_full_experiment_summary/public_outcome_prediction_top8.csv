@@ -1,0 +1,9 @@
+method,method_family,uses_outcome_labels_for_selection_or_training,n_tasks,spearman_with_failure,kendall_with_failure,hard_task_auc_oriented,cv_r2,cv_rmse,notes
+text_tfidf,supervised_text_predictor,True,1226,,,0.8426073619631902,0.4516448479813846,0.2236360683187484,controls for textual/template artifacts
+structural_random_forest,supervised_predictor,True,1226,,,0.7952130197682346,0.390427127166733,0.2357890866949401,supervised structural features with random forests
+structural_gradient_boosting,supervised_predictor,True,1226,,,0.7780197682344921,0.402150574870565,0.233510703550403,supervised structural features with gradient boosting
+structural_ridge,supervised_predictor,True,1226,,,0.7740985003408316,0.3711588490628932,0.2394866788321861,supervised structural features with linear models
+metadata_only,supervised_metadata_predictor,True,1226,,,0.7520790729379687,0.3641721449554541,0.2408134054938515,controls for benchmark/domain/family bias
+safety_exposure_only,scalar_proxy,False,1226,0.4420108201047925,0.3330174191884962,0.7115797546012269,,,
+read_write_tool_ratio,scalar_proxy,False,1226,0.3500322090294274,0.2610519344592716,0.7027828902522154,,,
+unweighted_structural_index,scalar_proxy,False,1226,0.2135213447670029,0.1403921972046442,0.6733827539195638,,,

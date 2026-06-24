@@ -1,0 +1,10 @@
+baseline,input_type,n_tasks,spearman_failure,kendall_failure,ridge_cv_r2,ridge_cv_rmse,rf_cv_r2,logit_hard_auc,rf_hard_auc
+full_atdi,scalar_index,4,0.9486832980505139,0.9128709291752769,,,,,
+length_only,scalar_index,4,0.7378647873726218,0.5477225575051662,,,,,
+tool_count_only,scalar_index,4,0.8333333333333335,0.7999999999999999,,,,,
+step_count_only,scalar_index,4,0.7378647873726218,0.5477225575051662,,,,,
+unweighted_atdi,scalar_index,4,0.9486832980505139,0.9128709291752769,,,,,
+structural_features_full,numeric_features,4,,,,,,,
+structural_features_no_safety,numeric_features,4,,,,,,,
+metadata_only,categorical_metadata,4,,,,,,,
+text_tfidf,task_description_text,4,,,,,,,

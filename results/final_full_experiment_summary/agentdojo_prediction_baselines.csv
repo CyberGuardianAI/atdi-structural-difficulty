@@ -1,0 +1,20 @@
+method,method_family,uses_outcome_labels_for_selection_or_training,n_tasks,spearman_with_failure,kendall_with_failure,hard_task_auc_oriented,cv_r2,cv_rmse,notes
+text_tfidf,supervised_text_predictor,True,726,,,0.8947211587083725,0.6454158109595955,0.1419301118505735,controls for textual/template artifacts
+structural_random_forest,supervised_predictor,True,726,,,0.838063461677382,0.5471484765904349,0.1603957210876707,supervised structural features with random forests
+structural_ridge,supervised_predictor,True,726,,,0.8295663873437839,0.4955191778151296,0.1692922949557848,supervised structural features with linear models
+structural_gradient_boosting,supervised_predictor,True,726,,,0.8201347251318356,0.5356957603992853,0.1624112789874622,supervised structural features with gradient boosting
+read_write_tool_ratio,scalar_proxy,False,726,0.4890510520017355,0.3615377681514757,0.7607635628115291,,,
+safety_exposure_only,scalar_proxy,False,726,0.4632185391652488,0.3275542160754514,0.7599102434443401,,,
+unweighted_structural_index,scalar_proxy,False,726,0.5114133486610466,0.3590282743580739,0.7533184642057357,,,
+atdi_without_safety,scalar_proxy,False,726,0.4864110223165756,0.3399819798439745,0.7274525030701436,,,
+metadata_only,supervised_metadata_predictor,True,726,,,0.7193301668713431,0.4635050474496243,0.1745812834795225,controls for benchmark/domain/family bias
+full_atdi,scalar_proxy,False,726,0.4448313009821815,0.3098207276810563,0.7115193599653253,,,
+instruction_length_only,scalar_proxy,False,726,0.474246838556274,0.3330991381938321,0.6970671097305496,,,
+memory_burden_only,scalar_proxy,False,726,0.360323332369141,0.2612967162901335,0.6593675503864769,,,
+step_count_only,scalar_proxy,False,726,0.2870259471815151,0.2150039792344092,0.6027911218666474,,,
+dependency_depth_only,scalar_proxy,False,726,0.2222060579222628,0.1761345505126635,0.5954182619374413,,,
+search_burden_only,scalar_proxy,False,726,0.1595579299695403,0.1116216154727659,0.5652224951238893,,,
+branching_factor_only,scalar_proxy,False,726,0.1052626772886143,0.0736556031637817,0.5453613739796287,,,
+tool_count_only,scalar_proxy,False,726,0.0695356106049949,0.0547647943524199,0.5294101712056636,,,
+constraint_count_only,scalar_proxy,False,726,0.0949690629010013,0.0784534429421432,0.5193057863179946,,,
+random_score_control,scalar_proxy,False,726,0.0175349633905244,0.0110016640303825,0.5187007874015748,,,

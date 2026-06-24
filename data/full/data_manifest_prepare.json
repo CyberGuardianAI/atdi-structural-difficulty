@@ -1,0 +1,33 @@
+{
+  "requested": [
+    "webarena_verified",
+    "workarena",
+    "agentdojo",
+    "swebench_verified",
+    "assistantbench",
+    "miniwob"
+  ],
+  "extracted": {
+    "webarena_verified": 812,
+    "workarena": 19915,
+    "agentdojo": 726,
+    "swebench_verified": 500,
+    "assistantbench": 214,
+    "miniwob": 253
+  },
+  "failures": [],
+  "package_versions": {
+    "webarena-verified": "1.2.3",
+    "browsergym-miniwob": "0.14.3",
+    "browsergym-webarena-verified": "NOT_INSTALLED",
+    "browsergym-workarena": "0.5.3",
+    "agentdojo": "0.1.35",
+    "swebench": "4.1.0",
+    "datasets": "4.8.5",
+    "gymnasium": "0.29.0",
+    "pandas": "3.0.3",
+    "numpy": "2.4.6",
+    "scikit-learn": "1.9.0",
+    "scipy": "1.17.1"
+  }
+}

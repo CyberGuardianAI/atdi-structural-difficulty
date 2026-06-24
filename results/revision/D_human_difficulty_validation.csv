@@ -1,0 +1,4 @@
+benchmark,atdi_vs,n,spearman,p_value
+visualwebarena,overall_difficulty,100,0.267,0.0071
+visualwebarena,reasoning_difficulty,100,-0.132,0.1895
+visualwebarena,visual_difficulty,100,0.172,0.0875

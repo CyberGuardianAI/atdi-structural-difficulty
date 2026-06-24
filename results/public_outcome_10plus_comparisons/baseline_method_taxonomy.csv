@@ -1,0 +1,34 @@
+method,comparison_class,role_or_origin
+atdi_median_difficulty,this_paper_or_ablation,ATDI method variant or ablation in this paper.
+atdi_stratified,this_paper_or_ablation,ATDI method variant or ablation in this paper.
+atdi_top_easy,this_paper_or_ablation,ATDI method variant or ablation in this paper.
+atdi_top_hard,this_paper_or_ablation,ATDI method variant or ablation in this paper.
+atdi_without_safety,this_paper_or_ablation,ATDI method variant or ablation in this paper.
+benchmark_balanced_random,control_baseline,Classical/simple control baseline for experimental validity.
+benchmark_difficulty_balanced,control_baseline,Classical/simple control baseline for experimental validity.
+branching_factor_only,control_baseline,Classical/simple control baseline for experimental validity.
+constraint_count_only,control_baseline,Classical/simple control baseline for experimental validity.
+dependency_depth_only,control_baseline,Classical/simple control baseline for experimental validity.
+difficulty_stratified_random,control_baseline,Classical/simple control baseline for experimental validity.
+family_balanced_random,control_baseline,Classical/simple control baseline for experimental validity.
+full_atdi,this_paper_or_ablation,ATDI method variant or ablation in this paper.
+hybrid_structure_difficulty,this_paper_or_ablation,ATDI method variant or ablation in this paper.
+instruction_length_only,control_baseline,Classical/simple control baseline for experimental validity.
+memory_burden_only,control_baseline,Classical/simple control baseline for experimental validity.
+metadata_only,control_baseline,Classical/simple control baseline for experimental validity.
+mid_range_30_70,recent_literature_or_benchmark_baseline,"Recent outcome-aware benchmark reduction baseline: selects tasks with historical pass rate in [0.3, 0.7]."
+outcome_entropy_oracle,oracle_upper_bound,Oracle upper bound using outcome labels; not deployable without historical outcomes.
+passrate_median,control_baseline,Classical/simple control baseline for experimental validity.
+random,control_baseline,Classical/simple control baseline for experimental validity.
+random_score_control,control_baseline,Classical/simple control baseline for experimental validity.
+read_write_tool_ratio,control_baseline,Classical/simple control baseline for experimental validity.
+safety_exposure_only,recent_literature_or_benchmark_baseline,Agent safety/tool-use exposure diagnostic axis inspired by recent tool-agent safety benchmarks.
+search_burden_only,control_baseline,Classical/simple control baseline for experimental validity.
+step_count_only,control_baseline,Classical/simple control baseline for experimental validity.
+structural_gradient_boosting,control_baseline,Classical/simple control baseline for experimental validity.
+structural_random_forest,control_baseline,Classical/simple control baseline for experimental validity.
+structural_ridge,control_baseline,Classical/simple control baseline for experimental validity.
+structure_kcenter,control_baseline,Classical/simple control baseline for experimental validity.
+text_tfidf,control_baseline,Classical/simple control baseline for experimental validity.
+tool_count_only,control_baseline,Classical/simple control baseline for experimental validity.
+unweighted_structural_index,this_paper_or_ablation,ATDI method variant or ablation in this paper.

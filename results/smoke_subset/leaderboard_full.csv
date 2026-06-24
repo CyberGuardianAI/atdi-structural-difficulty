@@ -1,0 +1,4 @@
+model,mean_success,n_runs,rank
+agent_a,0.25,4,1
+agent_b,0.25,4,2
+agent_c,0.25,4,3

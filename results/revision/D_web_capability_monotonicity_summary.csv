@@ -1,0 +1,5 @@
+benchmark,n_models,mean_rho,frac_positive
+assistantbench,3,-0.2346221297425691,0.0
+visualwebarena,3,-0.021149561855615572,0.3333333333333333
+webarena,4,0.08676123052238591,1.0
+workarena,4,0.37835909602393225,1.0

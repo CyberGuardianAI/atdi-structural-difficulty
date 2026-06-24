@@ -1,0 +1,15 @@
+{
+  "datasets": [
+    "swebench_verified",
+    "agentdojo"
+  ],
+  "n_tasks_loaded": 1226,
+  "n_feature_rows": 1226,
+  "n_result_rows": 94578,
+  "n_prediction_methods": 19,
+  "n_subset_methods": 14,
+  "subset_sizes": "16,32,64,128,256",
+  "random_repeats": 500,
+  "official_subset": null,
+  "seed": 20260519
+}

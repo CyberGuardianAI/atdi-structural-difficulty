@@ -1,0 +1,7 @@
+dataset,status,rows,unique_task_id,domains,families,meets_expected_minimum,note
+webarena_verified,ok,812,812,12,1,1,Official full WebArena-Verified task set should contain 812 tasks; hard subset contains 258 tasks when available.
+workarena,ok,19915,19915,118,714,1,WorkArena package snapshots vary; audit reports all extracted config/registry rows under the installed version.
+agentdojo,ok,726,726,4,2,1,AgentDojo paper reports 97 user tasks and 629 security test cases; this extractor reports package snapshot user/security rows.
+swebench_verified,ok,500,500,12,1,1,Official SWE-bench Verified split should contain 500 tasks.
+assistantbench,ok,214,214,1,3,1,AssistantBench default dataset contains 214 rows: validation 33 and test 181.
+miniwob,ok,253,253,1,253,1,MiniWoB++ count is all registered environments in the installed package snapshot.

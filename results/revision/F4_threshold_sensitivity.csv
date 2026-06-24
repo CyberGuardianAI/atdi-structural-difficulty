@@ -1,0 +1,16 @@
+scope,threshold,prevalence,full_atdi,best_scalar,structural_rf,text_tfidf,random
+swebench,median_0.50,0.5,0.638,0.663,0.645,0.6,0.54
+swebench,tertile_0.67,0.334,0.636,0.657,0.628,0.553,0.505
+swebench,quartile_0.75,0.254,0.64,0.662,0.682,0.587,0.515
+agentdojo,median_0.50,0.503,0.728,0.717,0.867,0.92,0.503
+agentdojo,tertile_0.67,0.337,0.739,0.751,0.844,0.905,0.519
+agentdojo,quartile_0.75,0.3,0.729,0.76,0.838,0.895,0.51
+webarena,median_0.50,0.52,0.538,0.535,0.534,0.593,0.52
+webarena,tertile_0.67,0.37,0.525,0.555,0.544,0.554,0.532
+webarena,quartile_0.75,0.37,0.525,0.555,0.544,0.554,0.611
+workarena,median_0.50,0.669,0.788,0.772,0.762,0.868,0.503
+workarena,tertile_0.67,0.669,0.788,0.772,0.762,0.868,0.557
+workarena,quartile_0.75,0.669,0.788,0.772,0.762,0.868,0.559
+visualwebarena,median_0.50,0.595,0.509,0.532,0.705,0.678,0.543
+visualwebarena,tertile_0.67,0.595,0.509,0.532,0.705,0.678,0.591
+visualwebarena,quartile_0.75,0.595,0.509,0.532,0.705,0.678,0.593

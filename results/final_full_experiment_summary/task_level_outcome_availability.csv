@@ -1,0 +1,7 @@
+dataset,task_rows,unique_tasks,task_level_outcomes,outcome_rows,outcome_models_or_runs,outcome_task_coverage
+webarena_verified,812,812,no_public_task_level_file,0,0,0
+workarena,19915,19915,no_public_task_level_file,0,0,0
+agentdojo,726,726,yes,27578,71,726
+swebench_verified,500,500,yes,67000,134,500
+assistantbench,214,214,no_public_task_level_file,0,0,0
+miniwob,253,253,no_public_task_level_file,0,0,0

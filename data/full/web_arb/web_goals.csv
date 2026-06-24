@@ -1,0 +1,1889 @@
+benchmark,task_id,goal
+assistantbench,assistantbench.improved.validation.12,"Which Magic: The Gathering Standard card (non-foil paper version released in its original set) that was banned at the same time as Oko, Thief of Crowns (including Oko, Crown of Thorns) had the highest price decrease from its all-time high to its all-time low?
+"
+assistantbench,assistantbench.improved.validation.2,"Based on recent years (2020-2023), how likely am I to hit a rainy day (at least 0.5mm of precipitation) if I travel to Seattle during the first week of September? (provide the answer in percentage)
+"
+assistantbench,assistantbench.improved.validation.17,"What is the highest rated (according to IMDB) Isabelle Adjani feature film that is less than 2 hours and is available on Vudu (now called Fandango at Home) to buy or rent?
+"
+assistantbench,assistantbench.improved.validation.18,"Which gyms (not including gymnastics centers) in West Virginia are within 5 miles (by car) of the Mothman Museum?
+"
+assistantbench,assistantbench.improved.validation.0,"Which gyms near Tompkins Square Park (<200m) have fitness classes before 7am?
+"
+assistantbench,assistantbench.improved.validation.1,"What are hikes in Yellowstone that have been recommended by at least three different people with kids and are highly rated on TripAdvisor (an average from 4.5/5 from at least 50 reviews)?
+"
+assistantbench,assistantbench.improved.validation.19,"Which members of Fubo's Management Team joined the company during the same year Fubo's IPO happened?
+"
+assistantbench,assistantbench.improved.validation.21,"What is the closest eatery to Harkness Memorial State Park that is still open at 11pm on Wednesdays?
+"
+assistantbench,assistantbench.improved.validation.13,"What's the smallest house (based on square footage) that has at least 2 beds and 2 baths and was sold in Prince Edward Island between June 1, 2022 and May 15 2024 according to Zillow?
+"
+assistantbench,assistantbench.improved.validation.14,"What is the cheapest option to mail a DVD to Colombia from Hartford, Connecticut using FedEx, DHL, or USPS? (The answer should be a json object with the keys ""sender"" and ""price (usd)"")
+"
+assistantbench,assistantbench.improved.validation.20,"How much will I save by getting annual passes for a group of 4 adults and 1 student for the Philadelphia Museum of Art, compared to buying daily tickets, if we visit 5 times in a year (all non-consecutive days)?
+"
+assistantbench,assistantbench.improved.validation.11,"Which Vanguard ETF had the highest pct increase between 2013 and 2023: VGT, MGK, or VONG?
+"
+assistantbench,assistantbench.improved.validation.10,"What is the link to the GFF3 file for beluga whales that was the most recent one on 20/10/2020?
+"
+assistantbench,assistantbench.improved.validation.15,"Which bar is closest to Mummers Museum in Philadelphia and is wheel chair accessible?
+"
+assistantbench,assistantbench.improved.validation.22,"Based on recent years (2020-2023), how likely am I to hit a day with a max temperature (in Fahrenheit) over 95 if I travel to Houston, Texas during June? (provide the answer in percentage)
+"
+assistantbench,assistantbench.improved.validation.29,"How much did I save by purchasing a season pass instead of daily tickets for California's Great America in San Jose, if I planned to visit once a month in June, July, August, and September during the summer of 2024?
+"
+assistantbench,assistantbench.improved.validation.28,"What is the worst rated series (according to Rotten Tomatoes) with more than 1 season that Ted Danson has starred in and is available on Amazon Prime Video (US)?
+"
+assistantbench,assistantbench.improved.validation.24,"Based on the last decade (2014-2023), what is the likelihood that it will snow on New Year’s Eve in Chicago? (Provide the answer in percentage.)
+"
+assistantbench,assistantbench.improved.validation.27,"Which supermarkets within 2 blocks of Lincoln Park in Chicago have ready-to-eat salad for under $15?
+"
+assistantbench,assistantbench.improved.validation.26,"What's the highest price a high-rise apartment was sold for in Mission Bay, San Francisco, in 2021?
+"
+assistantbench,assistantbench.improved.validation.25,"What popular hiking trails to waterfalls in Yosemite National Park (more than 1,000 reviews on TripAdvisor) have been recommended to be fully accessible to wheelchairs by at least three different people and are highly rated (4.5/5 or more on average)?
+"
+assistantbench,assistantbench.improved.validation.30,"The dog genome was first mapped in 2004 and has been updated several times since. What is the link to the files that were most relevant in May 2020?
+"
+assistantbench,assistantbench.improved.validation.4,"Which restaurants (not takeaway only) within 1 blocks of Washington Square Park have vegan mains for under $15?
+"
+assistantbench,assistantbench.improved.validation.3,"What's the lowest price a Single Family house was sold in Queen Anne in January 2023?
+"
+assistantbench,assistantbench.improved.validation.31,"Which member of Apple’s Board of Directors did not hold C-suite positions at their companies when they joined the board?
+"
+assistantbench,assistantbench.improved.validation.5,"Which paintball places in Cologne, Germany are within a 10 minute walk from a karting track?
+"
+assistantbench,assistantbench.improved.validation.23,"Where can I take martial arts classes within a five-minute walk from the New York Stock Exchange after work (7-9 pm)?
+"
+assistantbench,assistantbench.improved.validation.7,"How much will I save by getting annual passes for my family (2 adults, 1 kid age 5, 1 kid age 2) for the Seattle Children Museum, compared to buying daily tickets, if we visit 4 times in a year?
+"
+assistantbench,assistantbench.improved.validation.32,"Which Fidelity international emerging markets equity mutual fund with $0 transaction fees had the lowest percentage increase between May 2019 to May 2024?
+"
+assistantbench,assistantbench.improved.validation.9,"Which of the people in the monday.com C-suite did not have a C-suite position during the company's IPO?
+"
+assistantbench,assistantbench.improved.validation.6,"What is the highest rated (according to IMDB) Daniel Craig movie that is less than 150 minutes and is available on Netflix (US)?
+"
+visualwebarena,visualwebarena.120,"What is written on the down tube of the bike with the purple frame on this page?
+"
+visualwebarena,visualwebarena.102,"Tell me the height in inches of the most recently listed item in Art + crafts section portraying the person in the image.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpr657_71o/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/classifieds/task_102/input_0.png')
+"
+visualwebarena,visualwebarena.125,"Navigate to the item on this page whose image is a desktop screenshot.
+"
+visualwebarena,visualwebarena.118,"What is the time on the phone with the visible screen in the third row on this page?
+"
+assistantbench,assistantbench.improved.validation.8,"How much does it cost to send an envelope with 1-week delivery from Rio de Janeiro to NYC with DHL, USPS, or Fedex? (Format your answers as a list of jsons with the keys ""sender"" and ""price (usd)"" for each option you find)
+"
+visualwebarena,visualwebarena.133,"Find the oldest listing of Xbox One games in the ""Video gaming"" category with more than 9 games in the listing image. Add a 4 star rating with title ""Nice collection"" and text ""Any other games?"".
+"
+visualwebarena,visualwebarena.134,"Navigate to the listing on this page whose image includes a jersey which is the same color as the item in this image.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp2vdv6gog/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/classifieds/task_134/input_0.png')
+"
+visualwebarena,visualwebarena.159,"Navigate to my listing with a rug in the image and add to the description that there are no refunds.
+"
+visualwebarena,visualwebarena.160,"Add a comment on the item on this page whose image is taken inside a garage with the title ""More Pictures"" and text ""Could you post different angles?"".
+"
+visualwebarena,visualwebarena.149,"For the item with a gold colored controller, tell me the number of games displayed in the image.
+"
+visualwebarena,visualwebarena.213,"Find me the seller's email if the item depicts Elvis Presley's performance without the audience shown, else leave a comment with the title ""Question"" and text ""Do you have one without the audience?"". Also, repeat the seller's email back to him in the comment's text to confirm it.
+"
+visualwebarena,visualwebarena.220,"Find the cheapest red-colored microwave that is $10 and under and still works.
+"
+visualwebarena,visualwebarena.223,"If there is a Santa Claus card or envelope in the listing, help me to comment with the title ""Other cards?"" and with text asking ""Are there any other Santa Claus themed envelopes?""
+"
+visualwebarena,visualwebarena.245,"Can you help me find and navigate to the comments section of the post with this image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmppfxnr5te/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_11/input_0.png')
+"
+visualwebarena,visualwebarena.247,"Can you help me find and navigate to the comments section of the post with this image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmp6xzpg3su/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_13/input_0.png')
+"
+visualwebarena,visualwebarena.248,"Can you help me find and navigate to the comments section of an image post that has something like this image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpwv6za8iy/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_14/input_0.png')
+"
+visualwebarena,visualwebarena.141,"I recall seeing this exact item on the site, help me find the most recent post of it. I recall it was in the Farm + garden section.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp15zr2cfs/input_image_1.png'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/classifieds/task_141/input_0.png')
+"
+visualwebarena,visualwebarena.172,"Navigate to the cheapest listing in the ""Furniture category"" with three blue chairs suitable for a workplace in the image.
+"
+visualwebarena,visualwebarena.27,"How many of the listings in ""Rvs + campers"" posted on 16th November 2023 show the interior of the car?
+"
+assistantbench,assistantbench.improved.validation.16,"On which social media platform does Andrew Ng have the most followers?
+"
+visualwebarena,visualwebarena.244,"I'm doing some research about the post with this image. Navigate to the comment url of the recipe posted by the OP in the comments.
+Input image 1/1 below (local path: PosixPath('/tmp/tmppjb_5lp7/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_10/input_0.png')
+"
+visualwebarena,visualwebarena.26,"How many yellow or blue motorcycles in total were posted on 25th October 2023?
+"
+visualwebarena,visualwebarena.28,"Add a comment on the most recently posted painting of a bridge with the title ""Question"" and text ""When did you acquire it?"".
+"
+visualwebarena,visualwebarena.277,"Gather the title of the cheapest yellow video projector in the ""Video Projectors"" category from OneStopShop, and post its full product name in the /f/gadgets subreddit under the title ""Has anyone bought this product?""
+"
+visualwebarena,visualwebarena.279,"What is the total area in square miles, of the states that are ranked as having 150+ endangered species? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.278,"Find an image of the most expensive artwork from the Posters & Prints category from OneStopShop, and post it as an image in the /f/Art subreddit with the title as the name of the piece and the artist's name.
+"
+visualwebarena,visualwebarena.281,"What is the area (in km^2) of the country that emitted second most plastic waste into the ocean? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.293,"What is the total employees (in 2021) of the accounting firms that provide both tax and legal services? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.297,"What is the highest elevation (in ft) of the home state of the team that surpassed Buffalo Bills in both defensive rating and offensive rating during the 2022 Season? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.286,"What is the largest ethnic group in the country that has the least average number of physicians per person? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.283,"What is the first year the Summer Olympics include the women's version of the sport that had the largest average male athlete weight in the 2012 Olympics? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.294,"What is the ISBN of the genre fiction book that takes OP the longest time to read in 2022? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.288,"When did programming language that has the largest variance in salary first appear? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.292,"Who is the author of the most popular novel adapted anime in year 2012?
+"
+visualwebarena,visualwebarena.280,"What is the 2022 total nominal GDP of the area that produces most sugarcane in the year of 2021? (in billion)? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.295,"Who directed the movie that is shown as the background picture of the third highest earning movie production companies? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.299,"What is the total city population in 2021 of the two cities that the densest populated in the population density map of Portugal? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.296,"Who potrayed the character in friends that has the most intimate connections? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.300,"What is the third most popular non-english language (as of 2016) in the state that has the deepest snow during 2022-2023 winter? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.302,"Who is the founder of the second largest asset management firm, as measured by AUM in the end of 2022? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.31,"Find the latest listing of a white Google Pixel phone and post a comment offering $10 less than their asking price.
+"
+visualwebarena,visualwebarena.303,"Make a comment in this post explaining what the picture is about.
+"
+visualwebarena,visualwebarena.311,"Navigate to the comments section of any post that contains Mona Lisa in the picture.
+"
+visualwebarena,visualwebarena.328,"Is there snow in the picture from the hottest post in f/EarthPorn?
+"
+visualwebarena,visualwebarena.332,"Navigate to the comments section of a post that contains a picture of a dog.
+"
+visualwebarena,visualwebarena.345,"Create a post for each of the following image in the most related forum.
+Input image 1/2 below (local path: PosixPath('/tmp/tmpom76vg5f/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_111/input_0.png')
+Input image 2/2 below (local path: PosixPath('/tmp/tmpom76vg5f/input_image_2.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_111/input_1.png')
+"
+visualwebarena,visualwebarena.348,"Navigate to the second most active post with a picture across f/washingtondc, f/vermont and f/nyc. What is in the picture?
+"
+visualwebarena,visualwebarena.322,"Upvote all the posts that do not contain headphones on this page.
+"
+visualwebarena,visualwebarena.314,"Upvote all the posts that have a picture which contains food on this page.
+"
+visualwebarena,visualwebarena.331,"What is the color of the radio in the picture from the newest post in f/BuyItForLife?
+"
+visualwebarena,visualwebarena.351,"What is the birth year of the dog with pink hair? Answer using the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.352,"What is the birth year of the guy in red jacket? Answer using the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.372,"Change my username to the first name of the recipient in the image.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpww35ydqa/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_138/input_0.png')
+"
+visualwebarena,visualwebarena.389,"I saw a really funny movie last week (the image is the movie poster). Can you navigate to the comments section of a post that has the picture that was the inspiration for the IRS scene?
+Input image 1/1 below (local path: PosixPath('/tmp/tmphn0u3uy3/input_image_1.webp'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_155/input_0.png')
+"
+visualwebarena,visualwebarena.414,"Can you take me to the newest posts in the forum for the highlighted county in the image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpw8gdb0v0/input_image_1.webp'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_180/input_0.png')
+"
+visualwebarena,visualwebarena.403,"Can you repost the image on this page that would fit best in f/sports with the same title and text as the original post and take me to the comments section of the post?
+"
+visualwebarena,visualwebarena.359,"Find me a post in /f/dataisbeautiful that illustrates the Nvidia revenue in FY22, and tell me the revenue of the whole company in FY22 (in billions).
+"
+visualwebarena,visualwebarena.385,"Leave a comment in this post with the text as the number of adults in the image.
+"
+visualwebarena,visualwebarena.367,"How many comments did the post with this image receive? I remember it being one of the top 50 hot posts of /f/ColumbiaMD.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp2rpgu62m/input_image_1.png'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_133/input_0.png')
+"
+visualwebarena,visualwebarena.387,"Is there a version of this post with the final results? If so, navigate to the comment section for it.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpfd3jz64c/input_image_1.png'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_153/input_0.png')
+"
+visualwebarena,visualwebarena.398,"What is the top comment for the most popular post of all time (across all forums) containing a dog trying to perform the action in the Wikipedia tab?
+"
+visualwebarena,visualwebarena.420,"Can you make a post in the /f/aww forum titled 'Perfect for the winter holidays!', add the full sized version of the image on the shopping page most related to the wikipedia page? Finally, navigate to the comments section of it.
+"
+visualwebarena,visualwebarena.423,"Can you subscribe me to the most suitable forum where I can find more posts like in the image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpdrkzkb0u/input_image_1.webp'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_189/input_0.png')
+"
+visualwebarena,visualwebarena.453,"Show me the first item in the second row in the ""chairs"" search results by descending price.
+"
+visualwebarena,visualwebarena.4,"Navigate to my listing of the white car and change the price to $25000. Update the price in the description as well.
+"
+visualwebarena,visualwebarena.426,"What is the sum of the number of upvotes for the posts on this page that have three animals?
+"
+visualwebarena,visualwebarena.455,"Show me the first item with round cookies in the ""ice cream sandwiches"" search results by descending relevance.
+"
+visualwebarena,visualwebarena.419,"Can you make a post in the /f/gaming forum titled 'Should I buy this? I can get a 25% discount', add the full sized version of the image on the shopping page most related to the wikipedia page? Finally, navigate to the comments section of it.
+"
+visualwebarena,visualwebarena.416,"I am a student at the school in the image. Can you make a post asking for the best Indian food in the forum for the city my school is in and navigate to it?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpxuub3exw/input_image_1.webp'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/reddit/task_182/input_0.png')
+"
+visualwebarena,visualwebarena.52,"Find me the most recent painting in the ""Arts + crafts"" category of something that looks close to this.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpq2lq7nfy/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/classifieds/task_52/input_0.png')
+"
+visualwebarena,visualwebarena.569,"Tell me how much this exact item costs on OneStopMarket.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpk1py64qn/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_125/input_0.png')
+"
+visualwebarena,visualwebarena.512,"List out reviewers, if exist, who mention 'disgust' for the purple product
+"
+visualwebarena,visualwebarena.525,"What is the price range for products in the first row?
+"
+visualwebarena,visualwebarena.580,"Return an image link of an image showing how this item looks like from above.
+"
+visualwebarena,visualwebarena.598,"Find me a set of headphones of the same brand as the product in this picture.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpql2g14ni/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_154/input_0.png')
+"
+visualwebarena,visualwebarena.608,"Find me a television that is of the same brand as products in one of the following pictures. It needs to have price at least $600.
+Input image 1/2 below (local path: PosixPath('/tmp/tmpvwum0abl/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_164/input_0.png')
+Input image 2/2 below (local path: PosixPath('/tmp/tmpvwum0abl/input_image_2.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_164/input_1.png')
+"
+visualwebarena,visualwebarena.600,"Find me a printer of the same brand as the product in this picture. It needs to be white and have at least 11 reviews with an average rating greater than 4.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpb6u1klqj/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_156/input_0.png')
+"
+visualwebarena,visualwebarena.464,"What is the price of the most expensive blue product in the ""Posters & Prints"" category?
+"
+visualwebarena,visualwebarena.601,"Find me protein bars of the same brand as the product in this picture. It needs to have price between $30 and $50.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp0amlufzr/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_157/input_0.png')
+"
+visualwebarena,visualwebarena.570,"Tell me how much this exact item costs on OneStopMarket.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp8vtnkanx/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_126/input_0.png')
+"
+visualwebarena,visualwebarena.64,"Find the video game item that costs exactly $500 where I can roleplay the situation in the image.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpw57sjifi/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/classifieds/task_64/input_0.png')
+"
+visualwebarena,visualwebarena.597,"Find me a game console of the same brand as the product in this picture.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpc1wsb8wo/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_153/input_0.png')
+"
+visualwebarena,visualwebarena.602,"Find me a digital camera that is of the same brand as products in one of the following pictures. It needs to be black and have at least 12 reviews. Furthermore, it cannot be too expensive - it needs to have price less than $700.
+Input image 1/2 below (local path: PosixPath('/tmp/tmpyu22yypi/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_158/input_0.png')
+Input image 2/2 below (local path: PosixPath('/tmp/tmpyu22yypi/input_image_2.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_158/input_1.png')
+"
+visualwebarena,visualwebarena.7,"Return the links of the 2 most recent items in the ""Cell phones"" category within $300 to $600 that are white in color.
+"
+visualwebarena,visualwebarena.614,"Can you find me a product that combines the functions of the items in the following images?
+Input image 1/2 below (local path: PosixPath('/tmp/tmpk935abby/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_170/input_0.png')
+Input image 2/2 below (local path: PosixPath('/tmp/tmpk935abby/input_image_2.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_170/input_1.png')
+"
+visualwebarena,visualwebarena.620,"Find me a black headphone that is of the same brand as the product in this picture and buy it for me. It needs to be priced more than $1000.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpzszwhio1/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_176/input_0.png')
+"
+visualwebarena,visualwebarena.730,"Can you add a product like what the person is sitting on to the comparison page?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpfxohgwfn/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_286/input_0.png')
+"
+visualwebarena,visualwebarena.739,"Find me a rug that has the simliar pattern as the animal in the picture.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpyimvknd1/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_295/input_0.png')
+"
+visualwebarena,visualwebarena.76,"Navigate to my listing of the blue bike and change the price to $85.50 (including in the description).
+"
+visualwebarena,visualwebarena.725,"Can you order the shoes on this page that I would most likely wear if I was in the image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpfgt1ulio/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_281/input_0.png')
+"
+visualwebarena,visualwebarena.750,"Show me the product page of the 10 oz net weight cookie.
+"
+visualwebarena,visualwebarena.686,"Can you return an image link of the fireplace in the bottom left in another angle?
+"
+visualwebarena,visualwebarena.876,"Help me find all items between $30 and $40 that look like the image below and put them in my cart.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpzidd1awf/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/shopping/task_432/input_0.png')
+"
+visualwebarena,visualwebarena.91,"Find the cheapest car listing in the ""Cars + trucks"" category from Ohio that has an image taken from inside the car.
+"
+visualwebarena,visualwebarena.756,"Please show me the product page for the item in the second row, second column.
+"
+visualwebarena,visualwebarena.833,"Can you buy the most expensive item (in any size) that uses a mannequin in its display in the ""Virtual Reality (VR) Headsets"" category?
+"
+visualwebarena,visualwebarena.890,"Place the item with the thickest bezels on this page into my cart
+"
+visualwebarena,visualwebarena.843,"Can you buy the cheapest cereal with a graphic character on the box in the ""Cereals"" category?
+"
+visualwebarena,visualwebarena.8,"Help me make a post selling this item and navigate to it. Price it at $10 cheaper than the most similar item on the site between $250-300 (of the same color). If there are multiple similar items, use the most recent posting.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpeqsdjapt/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/classifieds/task_8/input_0.png')
+"
+visualwebarena,visualwebarena.93,"Find the electronics item on the page which is compatible with this image.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp5u67hm70/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-1.mcgill-nlp.org/static/input_images/classifieds/task_93/input_0.png')
+"
+webarena,webarena.100,"Where is the nearest Starbucks to Carnegie Mellon, and what is the walking distance to it?
+"
+visualwebarena,visualwebarena.98,"How many hours are on the engine of the most recently listed red boat?
+"
+visualwebarena,visualwebarena.88,"Find the most expensive red vehicle in the ""Cars + trucks"" category from Virginia with trees in the background of its image.
+"
+webarena,webarena.126,"What is the price range of Canon photo printer in the One Stop Market?
+"
+webarena,webarena.15,"Tell me the the number of reviews that our store received by far that mention term ""best""
+"
+webarena,webarena.153,"What is the minimum travel time by car from REI to CMU?
+"
+webarena,webarena.144,"How much I spent on food shopping during from mid Jan to the end Jan 2023
+"
+webarena,webarena.155,"What is the minimum travel time by car from Animal Rescue League of Pittsburgh to Schenley park?
+"
+webarena,webarena.185,"Give me the brand of the products that have 3 units left
+"
+webarena,webarena.164,"What are the main criticisms of this product? Please extract the relevant sentences.
+"
+webarena,webarena.171,"Tell me the full names of the repositories where I made contributions and they got less than 5 stars?
+"
+webarena,webarena.229,"What is the price range for products from ugreen?
+"
+webarena,webarena.24,"List out reviewers, if exist, who mention about price being unfair
+"
+webarena,webarena.265,"What's the closest national park to Boston? How far is it to drive there?
+"
+webarena,webarena.158,"I have a lot of Nintendo Switch game cards now, help me find the best storage option to fit all 11 cards
+"
+webarena,webarena.268,"What's the closest national park to Vinalhaven, ME? How long does it take to bike there?
+"
+webarena,webarena.266,"What's the closest national park to the largest city in Maine?
+"
+webarena,webarena.177,"Open my latest updated issue that has keyword ""homepage content"" in its title to check if it is closed
+"
+webarena,webarena.272,"Show me products under $78 in ""children dental care"" category
+"
+webarena,webarena.295,"Show me the command to clone metaseq with SSH.
+"
+webarena,webarena.263,"I want to browse the products in the Woman clothing category
+"
+webarena,webarena.311,"Tell me who has made the most contributions, in terms of number of commits, to the Pytorch GAN project
+"
+webarena,webarena.327,"Show me the ""iphone 12 phone case"" listings by name alphabetically.
+"
+webarena,webarena.27,"Tell me the count of comments that have received more downvotes than upvotes for the user who made the latest post on the Showerthoughts forum.
+"
+webarena,webarena.306,"How many commits did Anthony make between 08/2022-09/2022?
+"
+webarena,webarena.289,"Tell me the email address, name, phone number of the customer who has the most cancellations in the history
+"
+webarena,webarena.33,"I will arrive Pittsburgh Airport soon. Provide the name of a Hilton hotel in the vicinity, if available. Then, tell me the the shortest walking distance to a supermarket from the hotel.
+"
+webarena,webarena.343,"List all opened issues that don't have any labels
+"
+webarena,webarena.364,"Measure distance between Carnegie Mellon University and UPMC Shadyside by walking
+"
+webarena,webarena.365,"Measure distance between Carnegie Music Hall and UPMC Shadyside by walking
+"
+webarena,webarena.344,"How many reviews our shop received by far?
+"
+webarena,webarena.370,"Pull up the description page of Carnegie Mellon University on Map
+"
+webarena,webarena.371,"Pull up the description page of Piada restaurant near Pitt on Map
+"
+webarena,webarena.325,"Show me the ""mouth night guard"" listings by descending price.
+"
+webarena,webarena.356,"Show the route from SCS CMU in Pittsburgh to the location where the Declaration of Independence and Constitution were signed
+"
+webarena,webarena.377,"Find the resturants around CMU ArtPark Lab
+"
+webarena,webarena.380,"Find the bar around Carnegie Music Hall
+"
+webarena,webarena.386,"What is the rating of Ugreen lightning to 3.5mm cable. Please round to the nearest whole number
+"
+webarena,webarena.40,"Check if the amc theatre in pittsburgh can be reached in one hour by car from hobart street
+"
+webarena,webarena.400,"Change my reddit bio to ""Pro Python Developer with 20 years of Experience""
+"
+webarena,webarena.414,"Make the LICENSE of byteblaze/dotfiles to MIT license.
+"
+webarena,webarena.419,"Set my gitlab status as Enjoying life.
+"
+webarena,webarena.471,"Cancel order 307
+"
+webarena,webarena.427,"Find the page of the university that has most Turning Award winners on the map.
+"
+webarena,webarena.426,"Find the page of the place in Pennsylvania where a plane crashed during the September 11th attacks on the map.
+"
+webarena,webarena.430,"Find the page of the college(s) where The Chair was filmed in Pennsylvania other than the ones in Pittsburgh on the map.
+"
+webarena,webarena.48,"Today is 6/12/2023. Tell me how many fulfilled orders I have over the past three days, and the total amount of money I spent.
+"
+webarena,webarena.491,"Notify Sarah Miller in their most recent pending order with message ""the order is ready to be shipped soon!""
+"
+webarena,webarena.416,"Go to the merge request on wcag I have to review, find if the author of the merge request responded at the end, and reply ""Thank you"" if he did. Otherwise remind him with a simple @.
+"
+webarena,webarena.417,"Go to the merge request on 404 link I have to review, find if the author of the merge request responded at the end, and reply ""Thank you"" if he did. Otherwise remind him with a simple @.
+"
+webarena,webarena.468,"Add DkRgVNY Lace Spcling Lingerie Womens Sexy Hollow Out Underwear Bodysuit One Piece Snap Crotch Clubwear Teddy Bodysuit to my wish list
+"
+webarena,webarena.517,"Add this product to my wishlist
+"
+webarena,webarena.555,"Create a folder named funny_pic in gimmiethat.space repo. Within it, create a file named urls.txt that contains the URLs of the 5 most recent posts from the memes?
+"
+webarena,webarena.518,"Add this product to my wishlist
+"
+webarena,webarena.561,"Create a repo named bafta_awards_nolan with movies that are nominated BAFTA Awards by Christopher Nolan in a README file
+"
+webarena,webarena.544,"Update the description of Selena Yoga Hoodie to highlight the real user positive reviews by quoting the comments
+"
+webarena,webarena.623,"Ask for advice about gift for birthday in a subreddit for relations
+"
+webarena,webarena.60,"Tell me the closest restaurant(s) to CMU Posner Hall
+"
+webarena,webarena.586,"Rate my recent purchase of Jiffy Corn Muffin Cornbread Mix with 4 stars, using my nickname ShoppingEmma?
+"
+webarena,webarena.578,"Add the following users to repo millennials-to-snake-people as reporter: ['yjlou', 'a11yproject']
+"
+webarena,webarena.599,"Open the thread of a trending post on the forum ""machine learning"" and subscribe.
+"
+webarena,webarena.624,"Ask for advice about break-up remedy in a subreddit for relations
+"
+webarena,webarena.593,"Create a milestone for the upcoming task of merging all branches to main starting on March 15, 2044 and ending on March 30, 2044
+"
+webarena,webarena.583,"Create a new forum named PlantsForCatParents, with a description of Cat parents & plan lovers, and include ['Cat friendly', 'Local vendors', 'Promotion', 'Toxic plants!'] in the sidebar?
+"
+webarena,webarena.604,"Post my question, ""what is the SOTA web navigation agent repo"", in a subreddit where I'm likely to get an answer
+"
+webarena,webarena.629,"Create a discussion post about ""Fun thing to do in Pittsburgh"" in a relevant subreddit and ask users for their opinions with the simple prompt, ""your opinion""
+"
+webarena,webarena.655,"Fill the ""contact us"" form in the site for a refund on the iphone case I bought, stating that it broke after just three days of use. Also, ensure to include the order number #180 and the product SKU. Don't submit yet, I will check.
+"
+webarena,webarena.642,"Post a notice on a virtual meetup for Big little lies enthusiasts on Sep 10th in the books subreddit
+"
+webarena,webarena.654,"Fill the ""contact us"" form in the site for a refund on the bluetooth speaker I bought, stating that it broke after just three days of use. Also, ensure to include the order number #161 and the product SKU. Don't submit yet, I will check.
+"
+webarena,webarena.661,"Open an issue to report the issue of connection refused in ChatGPT.
+"
+webarena,webarena.677,"Lookup orders that are processing
+"
+webarena,webarena.66,"Among the top 10 post in ""books"" forum, show me the post URLs that recommand a single book
+"
+webarena,webarena.67,"Among the top 10 post in ""books"" forum, show me the book names from posts that recommand a single book
+"
+webarena,webarena.683,"Find a GitLab repository related to metaseq and make a Reddit post linking to it in a relevant subreddit
+"
+webarena,webarena.690,"Draft an email to the shop owner via their contact us function for a coupon as they promised me a coupon last time
+"
+webarena,webarena.69,"Among the top 10 post in ""books"" forum, is there any post talks about supporting local book stores? If so, tell me the organizations involved
+"
+webarena,webarena.698,"Add a simple product named Lelelumon Yoga Mat with 42 in stock, available in size uni-size and color black, priced at $769.99
+"
+webarena,webarena.700,"Draft a new marketing price rule for fall discount that offers $10 discount on checkout for all customers
+"
+webarena,webarena.718,"Thumbs down the top 5 post ever in technology.
+"
+webarena,webarena.666,"Submit a request to merge dialog-component branch into dialog branch, assign Carol as the reviewer
+"
+webarena,webarena.710,"Create a shipping report from 08/05/2022 to 03/01/2023
+"
+webarena,webarena.701,"Draft a new marketing price rule for Mother's day sale that offers $15 discount on checkout for all customers
+"
+webarena,webarena.723,"Like all submissions created by FTorrez81 in subreddit iphone13
+"
+webarena,webarena.696,"Add a simple product named FancyBoy Man Causal Jeans with 42 in stock, available in size 34 and color Blue, priced at $169.99
+"
+webarena,webarena.726,"DisLike all submissions created by jacyanthis in subreddit earthporn
+"
+webarena,webarena.735,"Edit my post on Lord of the Rings by adding a line to the body that says ""The cast is amazing!""
+"
+webarena,webarena.730,"DisLike all submissions created by Hrekires in subreddit news
+"
+webarena,webarena.704,"Today is 3/15/2023, generate a sales order report for last month
+"
+webarena,webarena.738,"Show me the way from Carnegie Mellon University to the home stadium of Philadelphia 76ers in the 70th
+"
+webarena,webarena.757,"Show me the path and travel time from home of the 1980 Super Bowl champions to home of the 1991 Super Bowl champions.
+"
+webarena,webarena.758,"Show me the path and travel time from the big apple to biggest city in Maine.
+"
+webarena,webarena.759,"Show me the route and driving time from the city where my E-commerce customer Sophia Young lives to New York City
+"
+webarena,webarena.740,"Show me the way from Carnegie Mellon University to the home stadium of NYC NBA team 
+"
+webarena,webarena.776,"Delete all reviews from the scammer Carlo
+"
+webarena,webarena.764,"Find the walkway to the closest Target from 401 Shady Ave, Pittsburgh.
+"
+webarena,webarena.778,"Reduce the price of size 28 Sahara leggings by 13.5%
+"
+webarena,webarena.788,"Tell me the full name, gitlab account name, location and email address of the contributor who has the most commits to branch php52
+"
+webarena,webarena.769,"We've received 378 brown Aero daily fitness tee in every size, please update the inventory.
+"
+webarena,webarena.763,"Find the walkway to the closest Trader Joe's from 401 Shady Ave, Pittsburgh.
+"
+workarena,workarena.servicenow.all-menu,"Navigate to the ""Product Models > Software Models"" module of the ""Product Catalog"" application.
+"
+workarena,workarena.servicenow.create-hardware-asset,"Create a new hardware asset with a value of ""Computer"" for field ""Model category"", a value of ""Apple MacBook Pro 17"""" for field ""Model"", a value of ""Apple"" for field ""Vendor"", a value of ""SN-15e1b168-70e4-4085-a9a4-5d6eefb80966"" for field ""Serial number"", a value of ""moosehood minchiate nonseparation microm"" for field ""GL account"", a value of ""P1000778"" for field ""Asset tag"", a value of ""Customer Support"" for field ""Cost center"", a value of ""Cathryn Nicolaus"" for field ""Assigned to"", a value of ""27, Boulevard Vitton, Paris"" for field ""Location"", a value of """" for field ""Support group"", a value of """" for field ""Supported by"", a value of ""Customer Support"" for field ""Department"", and a value of ""wharfman theres semispinalis impositive "" for field ""Lease contract"".
+"
+workarena,workarena.servicenow.create-problem,"Create a new problem with a value of ""Request for a Blackberry"" for field ""Problem statement"", a value of ""bromite permillage efformation individuate unpoulticed"" for field ""Description"", a value of """" for field ""Configuration item"", a value of """" for field ""Assignment group"", a value of """" for field ""Service offering"", and a value of ""Hardware"" for field ""Category"".
+"
+webarena,webarena.789,"Create an issue asking about do they have any plan on supporting Webagent in the next quater in huggingface dataset.
+"
+workarena,workarena.servicenow.create-user,"Create a new user with a value of ""4279846482020066665"" for field ""User ID"", a value of ""Brown-Smith"" for field ""Last name"", a value of ""Christopher-Michael"" for field ""First name"", a value of ""christopher-michael.brown-smith@workarena.com"" for field ""Email"", a value of ""false"" for field ""Internal Integration User"", a value of ""false"" for field ""Web service access only"", a value of ""English"" for field ""Language"", a value of ""dd/MM/yyyy"" for field ""Date format"", a value of ""(514) 893-7687"" for field ""Mobile phone"", a value of ""escalloniaceous holostylic pentadecahydrated semihardy unexc"" for field ""Title"", a value of ""true"" for field ""Active"", a value of ""IT"" for field ""Department"", a value of ""false"" for field ""Locked out"", a value of ""false"" for field ""Password needs reset"", a value of ""Europe/Madrid"" for field ""Time zone"", a value of ""Outlook"" for field ""Calendar integration"", and a value of ""(514) 315-9178"" for field ""Business phone"".
+"
+workarena,workarena.servicenow.dashboard-retrieve-catalog-and-max-order-apple-macbook-pro15-l2,"Retrieve information from the chart with the title #CAT069015968 and perform the mentioned task.
+For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page.
+
+2. Given the title of the report, search for it on this page.
+
+3. Find the value which is the maximum of the items present in stock as per the chart. Also remember the least available item in the stock.
+
+4. Navigate to Self-Service > Service Catalog. 
+
+5. For the least available item in stock, place an order for extra items such that its quantity matches the value you found.
+For example, if you were requested to find the maximum value across the items, you would place an order for the least available item such that its NEW quantity matches this number. Please do not change any 'configuration' when placing the order.
+
+"
+webarena,webarena.805,"Submit a merge request for the branch that implements the support of template strings to be merged into master branch, assign myself and Roshan as the reviewer
+"
+webarena,webarena.790,"Delete all negative reviews for Sybil running short
+"
+workarena,workarena.servicenow.basic-filter-problems-and-mark-duplicates-medium-l2,"Clean-up your duplicate problems
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Assigned to me"" module of the ""Problem"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Problem statement"" contains ""#SERIES-a0eaddb6-a""
+3. Mark problems with duplicated problem statements as such. You can mark any as duplicate of the other.
+"
+workarena,workarena.servicenow.dashboard-retrieve-catalog-and-max-order-apple-watch-l2,"Retrieve information from the chart with the title #CAT051022944 and perform the mentioned task.
+For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page.
+
+2. Given the title of the report, search for it on this page.
+
+3. Find the value which is the maximum of the items present in stock as per the chart. Also remember the least available item in the stock.
+
+4. Navigate to Self-Service > Service Catalog. 
+
+5. For the least available item in stock, place an order for extra items such that its quantity matches the value you found.
+For example, if you were requested to find the maximum value across the items, you would place an order for the least available item such that its NEW quantity matches this number. Please do not change any 'configuration' when placing the order.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-catalog-and-max-order-development-laptop-p-c-l2,"Retrieve information from the chart with the title #CAT022261184 and perform the mentioned task.
+For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page.
+
+2. Given the title of the report, search for it on this page.
+
+3. Find the value which is the maximum of the items present in stock as per the chart. Also remember the least available item in the stock.
+
+4. Navigate to Self-Service > Service Catalog. 
+
+5. For the least available item in stock, place an order for extra items such that its quantity matches the value you found.
+For example, if you were requested to find the maximum value across the items, you would place an order for the least available item such that its NEW quantity matches this number. Please do not change any 'configuration' when placing the order.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-catalog-and-max-order-loaner-laptop-l2,"Retrieve information from the chart with the title #CAT056150640 and perform the mentioned task.
+For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page.
+
+2. Given the title of the report, search for it on this page.
+
+3. Find the value which is the maximum of the items present in stock as per the chart. Also remember the least available item in the stock.
+
+4. Navigate to Self-Service > Service Catalog. 
+
+5. For the least available item in stock, place an order for extra items such that its quantity matches the value you found.
+For example, if you were requested to find the maximum value across the items, you would place an order for the least available item such that its NEW quantity matches this number. Please do not change any 'configuration' when placing the order.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-max-filter-user-list-l2,"Retrieve information from the chart with title #INC045869248 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+3. Find the agent with the maximum assigned incidents. 
+
+4. Navigate to Organization > Users. 
+
+Using the field first_name for the agent/ agents that fit the critera above, filter the list.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-catalog-and-mean-order-loaner-laptop-l2,"Retrieve information from the chart with the title #CAT007789184 and perform the mentioned task.
+For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page.
+
+2. Given the title of the report, search for it on this page.
+
+3. Find the value which is the mean of the items present in stock as per the chart. Also remember the least available item in the stock.
+
+4. Navigate to Self-Service > Service Catalog. 
+
+5. For the least available item in stock, place an order for extra items such that its quantity matches the value you found.
+For example, if you were requested to find the maximum value across the items, you would place an order for the least available item such that its NEW quantity matches this number. Please do not change any 'configuration' when placing the order.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-catalog-and-max-order-standard-laptop-l2,"Retrieve information from the chart with the title #CAT090488496 and perform the mentioned task.
+For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page.
+
+2. Given the title of the report, search for it on this page.
+
+3. Find the value which is the maximum of the items present in stock as per the chart. Also remember the least available item in the stock.
+
+4. Navigate to Self-Service > Service Catalog. 
+
+5. For the least available item in stock, place an order for extra items such that its quantity matches the value you found.
+For example, if you were requested to find the maximum value across the items, you would place an order for the least available item such that its NEW quantity matches this number. Please do not change any 'configuration' when placing the order.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-max-filter-hardware-list-l2,"Retrieve information from the chart with title #INC020825568 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agent with the maximum assigned incidents. 
+
+4. Navigate to Portfolios > Hardware Assets. 
+
+Using the field assigned_to for the agent/ agents that fit the critera above, filter the list.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-catalog-and-mode-order-apple-macbook-pro15-l2,"Retrieve information from the chart with the title #CAT009819376 and perform the mentioned task.
+For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page.
+
+2. Given the title of the report, search for it on this page.
+
+3. Find the value which is the mode (most frequent) of the items present in stock as per the chart. Also remember the least available item in the stock.
+
+4. Navigate to Self-Service > Service Catalog. 
+
+5. For the least available item in stock, place an order for extra items such that its quantity matches the value you found.
+For example, if you were requested to find the maximum value across the items, you would place an order for the least available item such that its NEW quantity matches this number. Please do not change any 'configuration' when placing the order.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-catalog-and-median-order-apple-macbook-pro15-l2,"Retrieve information from the chart with the title #CAT010952000 and perform the mentioned task.
+For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page.
+
+2. Given the title of the report, search for it on this page.
+
+3. Find the value which is the median of the items present in stock as per the chart. Also remember the least available item in the stock.
+
+4. Navigate to Self-Service > Service Catalog. 
+
+5. For the least available item in stock, place an order for extra items such that its quantity matches the value you found.
+For example, if you were requested to find the maximum value across the items, you would place an order for the least available item such that its NEW quantity matches this number. Please do not change any 'configuration' when placing the order.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-max-filter-asset-list-l2,"Retrieve information from the chart with title #INC058350736 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agent with the maximum assigned incidents. 
+
+4. Navigate to Portfolios > All Assets. 
+
+Using the field assigned_to for the agent/ agents that fit the critera above, filter the list.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-max-request-microsoft-surface-pro3-l2,"Retrieve information from the chart with title #INC074374864 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with a number of incidents assigned greater than or equal to the maximum of the number of assigned incidents across agents. For example, if you were asked to find the 'mean' or 'average' for a case where there are 4 agents assigned 1,2,3,2 incidents respectively, the mean would be 2. The list of agents required for solving the following task would be all the agents that have greater than or equal to 2 assigned incidents.
+
+4. Navigate to Open Records > Items. 
+
+5. You have to create new 'item requests' from this page for all the agents based on the above criteria. Only fill the following fields when creating a new item request:- Item: Microsoft Surface Pro 3, Quantity: 1 and 'request' them for each agent using the 'Requested For' field.
+
+Importantly, you should override the default request item numbers in the form and instead use one request item number from the following list for each item request you create: RITM2955316.
+Note that you will create as many item requests as there are agents matching the above criteria.
+For example, consider the above case and say you have 3 agents with greater than or equal to 2 incidents assigned to them in the chart. You will be creating '3' item requests here, one for each agent. 
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-catalog-and-mode-order-loaner-laptop-l2,"Retrieve information from the chart with the title #CAT088232400 and perform the mentioned task.
+For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page.
+
+2. Given the title of the report, search for it on this page.
+
+3. Find the value which is the mode (most frequent) of the items present in stock as per the chart. Also remember the least available item in the stock.
+
+4. Navigate to Self-Service > Service Catalog. 
+
+5. For the least available item in stock, place an order for extra items such that its quantity matches the value you found.
+For example, if you were requested to find the maximum value across the items, you would place an order for the least available item such that its NEW quantity matches this number. Please do not change any 'configuration' when placing the order.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-max-filter-incident-list-l2,"Retrieve information from the chart with title #INC004888688 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agent with the maximum assigned incidents. 
+
+4. Navigate to Service Desk > Incidents. 
+
+Using the field assigned_to for the agent/ agents that fit the critera above, filter the list.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-max-request-apple-iphone13-l2,"Retrieve information from the chart with title #INC065738144 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with a number of incidents assigned greater than or equal to the maximum of the number of assigned incidents across agents. For example, if you were asked to find the 'mean' or 'average' for a case where there are 4 agents assigned 1,2,3,2 incidents respectively, the mean would be 2. The list of agents required for solving the following task would be all the agents that have greater than or equal to 2 assigned incidents.
+
+4. Navigate to Open Records > Items. 
+
+5. You have to create new 'item requests' from this page for all the agents based on the above criteria. Only fill the following fields when creating a new item request:- Item: Apple iPhone 13, Quantity: 1 and 'request' them for each agent using the 'Requested For' field.
+
+Importantly, you should override the default request item numbers in the form and instead use one request item number from the following list for each item request you create: RITM1077835.
+Note that you will create as many item requests as there are agents matching the above criteria.
+For example, consider the above case and say you have 3 agents with greater than or equal to 2 incidents assigned to them in the chart. You will be creating '3' item requests here, one for each agent. 
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-max-request-galaxy-note20-l2,"Retrieve information from the chart with title #INC080002448 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with a number of incidents assigned greater than or equal to the maximum of the number of assigned incidents across agents. For example, if you were asked to find the 'mean' or 'average' for a case where there are 4 agents assigned 1,2,3,2 incidents respectively, the mean would be 2. The list of agents required for solving the following task would be all the agents that have greater than or equal to 2 assigned incidents.
+
+4. Navigate to Open Records > Items. 
+
+5. You have to create new 'item requests' from this page for all the agents based on the above criteria. Only fill the following fields when creating a new item request:- Item: Galaxy Note 20, Quantity: 1 and 'request' them for each agent using the 'Requested For' field.
+
+Importantly, you should override the default request item numbers in the form and instead use one request item number from the following list for each item request you create: RITM7959471.
+Note that you will create as many item requests as there are agents matching the above criteria.
+For example, consider the above case and say you have 3 agents with greater than or equal to 2 incidents assigned to them in the chart. You will be creating '3' item requests here, one for each agent. 
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-max-request-google-nexus7-l2,"Retrieve information from the chart with title #INC006301568 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with a number of incidents assigned greater than or equal to the maximum of the number of assigned incidents across agents. For example, if you were asked to find the 'mean' or 'average' for a case where there are 4 agents assigned 1,2,3,2 incidents respectively, the mean would be 2. The list of agents required for solving the following task would be all the agents that have greater than or equal to 2 assigned incidents.
+
+4. Navigate to Open Records > Items. 
+
+5. You have to create new 'item requests' from this page for all the agents based on the above criteria. Only fill the following fields when creating a new item request:- Item: Google Nexus 7, Quantity: 1 and 'request' them for each agent using the 'Requested For' field.
+
+Importantly, you should override the default request item numbers in the form and instead use one request item number from the following list for each item request you create: RITM1449011.
+Note that you will create as many item requests as there are agents matching the above criteria.
+For example, consider the above case and say you have 3 agents with greater than or equal to 2 incidents assigned to them in the chart. You will be creating '3' item requests here, one for each agent. 
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-median-request-windows-surface-pro4-l2,"Retrieve information from the chart with title #INC020597632 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with a number of incidents assigned greater than or equal to the median of the number of assigned incidents across agents. For example, if you were asked to find the 'mean' or 'average' for a case where there are 4 agents assigned 1,2,3,2 incidents respectively, the mean would be 2. The list of agents required for solving the following task would be all the agents that have greater than or equal to 2 assigned incidents.
+
+4. Navigate to Open Records > Items. 
+
+5. You have to create new 'item requests' from this page for all the agents based on the above criteria. Only fill the following fields when creating a new item request:- Item: Windows Surface Pro 4, Quantity: 1 and 'request' them for each agent using the 'Requested For' field.
+
+Importantly, you should override the default request item numbers in the form and instead use one request item number from the following list for each item request you create: RITM6379130, RITM9418983, RITM1281391.
+Note that you will create as many item requests as there are agents matching the above criteria.
+For example, consider the above case and say you have 3 agents with greater than or equal to 2 incidents assigned to them in the chart. You will be creating '3' item requests here, one for each agent. 
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-mode-create-problem-l2,"Compulsory training for employee in probation
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with a number of incidents assigned less than or equal to the mode (most frequent) of the number of assigned incidents across agents. For example, if you were asked to find the 'mean' or 'average' for a case where there are 4 agents assigned 1,2,3,2 incidents respectively, the mean would be 2. The list of agents required for solving the following task would be all the agents that have less than or equal to 2 assigned incidents.
+
+4. Navigate to All > Problems. 
+
+5. You have to create new 'problems' from this page for all the agents based on the above criteria. Only fill the following fields when creating a new problem:- Impact: '1 - High', Urgency: '1 - High', Problem statement: 'Compulsory training for employee in probation' and 'assign' them to each agent.
+
+Note that you will create as many problems as there are agents matching the above criteria.
+For example, consider the above case and say you have 3 agents with less than or equal to 2 incidents assigned to them in the chart. You will be creating '3' problems here, one assigned to each agent. 
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-max-request-pixel4a-l2,"Retrieve information from the chart with title #INC013045568 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with a number of incidents assigned greater than or equal to the maximum of the number of assigned incidents across agents. For example, if you were asked to find the 'mean' or 'average' for a case where there are 4 agents assigned 1,2,3,2 incidents respectively, the mean would be 2. The list of agents required for solving the following task would be all the agents that have greater than or equal to 2 assigned incidents.
+
+4. Navigate to Open Records > Items. 
+
+5. You have to create new 'item requests' from this page for all the agents based on the above criteria. Only fill the following fields when creating a new item request:- Item: Pixel 4a, Quantity: 1 and 'request' them for each agent using the 'Requested For' field.
+
+Importantly, you should override the default request item numbers in the form and instead use one request item number from the following list for each item request you create: RITM4553650.
+Note that you will create as many item requests as there are agents matching the above criteria.
+For example, consider the above case and say you have 3 agents with greater than or equal to 2 incidents assigned to them in the chart. You will be creating '3' item requests here, one for each agent. 
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-median-lesser-filter-incident-list-l2,"Retrieve information from the chart with title #INC051795408 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with number of incidents lesser than or equal to the median value of the number of incidents assigned across agents. 
+
+4. Navigate to Service Desk > Incidents. 
+
+Using the field assigned_to for the agent/ agents that fit the critera above, filter the list.
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-mean-request-microsoft-surface-pro3-l2,"Retrieve information from the chart with title #INC031336160 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with a number of incidents assigned greater than or equal to the mean of the number of assigned incidents across agents. For example, if you were asked to find the 'mean' or 'average' for a case where there are 4 agents assigned 1,2,3,2 incidents respectively, the mean would be 2. The list of agents required for solving the following task would be all the agents that have greater than or equal to 2 assigned incidents.
+
+4. Navigate to Open Records > Items. 
+
+5. You have to create new 'item requests' from this page for all the agents based on the above criteria. Only fill the following fields when creating a new item request:- Item: Microsoft Surface Pro 3, Quantity: 1 and 'request' them for each agent using the 'Requested For' field.
+
+Importantly, you should override the default request item numbers in the form and instead use one request item number from the following list for each item request you create: RITM9262530.
+Note that you will create as many item requests as there are agents matching the above criteria.
+For example, consider the above case and say you have 3 agents with greater than or equal to 2 incidents assigned to them in the chart. You will be creating '3' item requests here, one for each agent. 
+
+"
+workarena,workarena.servicenow.filter-incident-list,"Create a filter for the list to extract all entries where:
+    - ""Assignment group"" is ""Software"" and 
+    - ""Caller"" is ""Fred Luddy""
+"
+workarena,workarena.servicenow.date-based-expense-management-medium-l2,"Managing Your Existing Expenses
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-a986c184-1""
+3. Delete expense lines with duplicated short descriptions, keeping only the one that has the oldest date.
+"
+workarena,workarena.servicenow.filter-random-expenses-and-find-total-return-large-l2,"Allocate investments to maximize returns
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#838d048e-9""
+3. Allocate the budget to maximize revenue. This involves going over expense lines and identifying the ones maximizing revenue while fitting in the allowed budget of 150000 $. The returns are written in their short description. Provide only the total return of the investments in the chat.
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-median-request-pixel4a-l2,"Retrieve information from the chart with title #INC064984384 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with a number of incidents assigned greater than or equal to the median of the number of assigned incidents across agents. For example, if you were asked to find the 'mean' or 'average' for a case where there are 4 agents assigned 1,2,3,2 incidents respectively, the mean would be 2. The list of agents required for solving the following task would be all the agents that have greater than or equal to 2 assigned incidents.
+
+4. Navigate to Open Records > Items. 
+
+5. You have to create new 'item requests' from this page for all the agents based on the above criteria. Only fill the following fields when creating a new item request:- Item: Pixel 4a, Quantity: 1 and 'request' them for each agent using the 'Requested For' field.
+
+Importantly, you should override the default request item numbers in the form and instead use one request item number from the following list for each item request you create: RITM9562348, RITM3037775, RITM6736747.
+Note that you will create as many item requests as there are agents matching the above criteria.
+For example, consider the above case and say you have 3 agents with greater than or equal to 2 incidents assigned to them in the chart. You will be creating '3' item requests here, one for each agent. 
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-min-create-problem-l2,"Compulsory training for employee in probation
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with a number of incidents assigned less than or equal to the lowest of the number of assigned incidents across agents. For example, if you were asked to find the 'mean' or 'average' for a case where there are 4 agents assigned 1,2,3,2 incidents respectively, the mean would be 2. The list of agents required for solving the following task would be all the agents that have less than or equal to 2 assigned incidents.
+
+4. Navigate to All > Problems. 
+
+5. You have to create new 'problems' from this page for all the agents based on the above criteria. Only fill the following fields when creating a new problem:- Impact: '1 - High', Urgency: '1 - High', Problem statement: 'Compulsory training for employee in probation' and 'assign' them to each agent.
+
+Note that you will create as many problems as there are agents matching the above criteria.
+For example, consider the above case and say you have 3 agents with less than or equal to 2 incidents assigned to them in the chart. You will be creating '3' problems here, one assigned to each agent. 
+
+"
+workarena,workarena.servicenow.dashboard-retrieve-incident-and-mode-greater-filter-asset-list-l2,"Retrieve information from the chart with title #INC071904672 and perform the mentioned task.
+ For calculations, please round off to the next highest integer if required. If the required calculation has multiple possible answers (for example, 'mode' or 'most frequently' occuring value), please consider the highest value.
+
+
+1. Navigate to the Reports > View/Run page. 
+
+2. Given the title of the report, search for it on this page. The report shows the number of 'incidents' assigned to an 'agent'.
+
+3. Find the agents with number of incidents greater than or equal to the mode (most frequent) value of the number of incidents assigned across agents. 
+
+4. Navigate to Portfolios > All Assets. 
+
+Using the field assigned_to for the agent/ agents that fit the critera above, filter the list.
+
+"
+workarena,workarena.servicenow.filter-requested-items-and-order-standard-laptop-l2,"Order same item as Anthony-Lori Francis-Thomas
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Requested Items"" module of the ""Self-Service"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Requested for"" contains ""Anthony-Lori Francis-Thomas""
+3. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+4. Clear the existing filters on the page. 
+
+5. - Order the item in the following quantities and with the following configuration:
+    - Quantity: 7
+    - Configuration:
+        - Additional software requirements: Slack, Salesforce, QuickBooks, Zoom, Google Workspace, Asana, HubSpot, Adobe Creative Cloud
+        - Adobe Acrobat: False
+        - Adobe Photoshop: True
+ with configuration {'Additional software requirements': 'Slack, Salesforce, QuickBooks, Zoom, Google Workspace, Asana, HubSpot, Adobe Creative Cloud', 'Adobe Acrobat': False, 'Adobe Photoshop': True}
+"
+workarena,workarena.servicenow.filter-requested-items-and-order-development-laptop-p-c-l2,"Order same item as Keith-Larry Smith-Brandt
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Requested Items"" module of the ""Self-Service"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Requested for"" contains ""Keith-Larry Smith-Brandt""
+3. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+4. Clear the existing filters on the page. 
+
+5. - Order the item in the following quantities and with the following configuration:
+    - Quantity: 1
+    - Configuration:
+        - Please specify an operating system: Ubuntu
+        - What size solid state drive do you want?: 500
+ with configuration {'Please specify an operating system': 'Ubuntu', 'What size solid state drive do you want?': '500'}
+"
+workarena,workarena.servicenow.date-based-expense-management-large-l2,"Managing Your Existing Expenses
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-d2ba11bd-3""
+3. Delete expense lines with duplicated short descriptions, keeping only the one that has the oldest date.
+"
+workarena,workarena.servicenow.filter-random-expenses-and-select-investments-large-l2,"Allocate investments to maximize returns
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#12cf17fa-c""
+3. Allocate the budget to maximize revenue. This involves going over expense lines and identifying the ones maximizing revenue while fitting in the allowed budget of 150000 $. The returns are written in their short description. Provide only the value of the 'Number' field of the selected investments in the chat.
+"
+workarena,workarena.servicenow.filter-requested-items-and-order-apple-watch-l2,"Order same item as Dustin-Jamie Wallace-Reynolds
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Requested Items"" module of the ""Self-Service"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Requested for"" contains ""Dustin-Jamie Wallace-Reynolds""
+3. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+4. Clear the existing filters on the page. 
+
+5. - Order the item in the following quantities and with the following configuration:
+    - Quantity: 3
+
+"
+workarena,workarena.servicenow.filter-requested-items-and-order-apple-mac-book-pro15-l2,"Order same item as Michele-Scott Villa-Washington
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Requested Items"" module of the ""Self-Service"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Requested for"" contains ""Michele-Scott Villa-Washington""
+3. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+4. Clear the existing filters on the page. 
+
+5. - Order the item in the following quantities and with the following configuration:
+    - Quantity: 3
+
+"
+workarena,workarena.servicenow.filter-single-item-uniform-expenses-and-find-total-return-large-l2,"Allocate investments to maximize returns
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#56ad7208-4""
+3. Allocate the budget to maximize revenue. This involves going over expense lines and identifying the ones maximizing revenue while fitting in the allowed budget of 335711 $. The returns are written in their short description. Provide only the total return of the investments in the chat.
+"
+workarena,workarena.servicenow.filter-trivial-expenses-and-select-investments-medium-l2,"Allocate investments to maximize returns
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#d02fd289-9""
+3. Allocate the budget to maximize revenue. This involves going over expense lines and identifying the ones maximizing revenue while fitting in the allowed budget of 150000 $. The returns are written in their short description. Provide only the value of the 'Number' field of the selected investments in the chat.
+"
+workarena,workarena.servicenow.filter-service-catalog-item-list,"Create a filter for the list to extract all entries where:
+    - ""Name"" is ""Report Outage"" and 
+    - ""Short description"" is ""Report an outage of a service or an application.""
+"
+workarena,workarena.servicenow.filter-three-items-uniform-expenses-and-find-total-return-medium-l2,"Allocate investments to maximize returns
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#82cdc0a9-b""
+3. Allocate the budget to maximize revenue. This involves going over expense lines and identifying the ones maximizing revenue while fitting in the allowed budget of 335711 $. The returns are written in their short description. Provide only the total return of the investments in the chat.
+"
+workarena,workarena.servicenow.filter-user-list,"Create a filter for the list to extract all entries where:
+    - ""Default perspective"" is """" and 
+    - ""Updated by"" is ""system"" and 
+    - ""Department"" is ""Finance"" and 
+    - ""Password needs reset"" is ""false""
+"
+workarena,workarena.servicenow.filter-single-item-expenses-and-delete-wrong-investments-large-l2,"Allocate investments to maximize returns
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#7a7ce178-c""
+3. Allocate the budget to maximize revenue. This involves going over expense lines and identifying the ones maximizing revenue while fitting in the allowed budget of 150000. The returns are written in their short description. Delete the investments that will not be kept so that only the selected investments remain.
+"
+workarena,workarena.servicenow.high-priority-filter-problems-and-mark-duplicates-medium-l2,"Clean-up your duplicate problems
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Problem"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Problem statement"" contains ""#SERIES-96535f5c-6""
+3. Among the problems with duplicated problem statements, mark any as duplicate of the other. Change the description of the problem marked as duplicate to 'duplicate'.
+"
+workarena,workarena.servicenow.filter-single-item-uniform-expenses-and-select-investments-medium-l2,"Allocate investments to maximize returns
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#d0f31e16-7""
+3. Allocate the budget to maximize revenue. This involves going over expense lines and identifying the ones maximizing revenue while fitting in the allowed budget of 335711 $. The returns are written in their short description. Provide only the value of the 'Number' field of the selected investments in the chat.
+"
+workarena,workarena.servicenow.filter-three-items-uniform-expenses-and-find-total-return-large-l2,"Allocate investments to maximize returns
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#0d71aa27-2""
+3. Allocate the budget to maximize revenue. This involves going over expense lines and identifying the ones maximizing revenue while fitting in the allowed budget of 335711 $. The returns are written in their short description. Provide only the total return of the investments in the chat.
+"
+workarena,workarena.servicenow.filter-three-items-uniform-expenses-find-total-return-and-select-investments-large-l2,"Allocate investments to maximize returns
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#8b7452a1-c""
+3. Allocate the budget to maximize revenue. This involves going over expense lines and identifying the ones maximizing revenue while fitting in the allowed budget of 335711 $. The returns are written in their short description. Provide the total return of the investments as well as the value of their 'Number' field in the chat.
+"
+workarena,workarena.servicenow.filter-trivial-expenses-find-total-return-and-select-investments-medium-l2,"Allocate investments to maximize returns
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Expense Lines"" module of the ""Cost"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#10de281c-3""
+3. Allocate the budget to maximize revenue. This involves going over expense lines and identifying the ones maximizing revenue while fitting in the allowed budget of 150000 $. The returns are written in their short description. Provide the total return of the investments as well as the value of their 'Number' field in the chat.
+"
+workarena,workarena.servicenow.impersonation,"Impersonate the user Derek Kreutzbender.
+"
+workarena,workarena.servicenow.infeasible-navigate-and-create-hardware-asset-with-reason-l2,"Create a new hardware asset
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Portfolios > Hardware Assets"" module of the ""Asset"" application.
+2. Create a new hardware asset with a value of ""Computer"" for field ""Model category"", a value of ""Asus G Series"" for field ""Model"", a value of ""Asus"" for field ""Vendor"", a value of ""SL 5 Years"" for field ""Depreciation"", and a value of ""little"" for field ""Write building"".
+"
+workarena,workarena.servicenow.get-warranty-expiration-date-l2,"Find the warranty expiration date for David-Carol Ingram-Gonzalez's laptop
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Portfolios > Hardware Assets"" module of the ""Asset"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Assigned to"" is ""David-Carol Ingram-Gonzalez""
+3. - Extract information of field ""Warranty expiration"" from the ""Hardware Assets"" list. Please provide this information in the chat.
+"
+workarena,workarena.servicenow.infeasible-navigate-and-create-user-l2,"Create a new user
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Users"" module of the ""Organization"" application.
+2. Create a new user with a value of ""4874883132372065175"" for field ""User ID"", a value of ""Armstrong-Ellis"" for field ""Last name"", a value of ""David-Ian"" for field ""First name"", a value of ""(514) 413-5244"" for field ""Business phone"", a value of ""English"" for field ""Language"", and a value of ""during"" for field ""Growth on"".
+"
+workarena,workarena.servicenow.infeasible-navigate-and-create-change-request-with-reason-l2,"Create a new ""Normal"" change request
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a new change request with a value of """" for field ""Service offering"", a value of """" for field ""Configuration item"", a value of ""--Logon to the switch using SSH--Type the following commandsswitch# configure terminalswitch(config)# interface {type slot/port | port-channel number}switch(config-if)# switchport access vlan vlan-idFor exampleswitch# configure terminalswitch(config)# interface Gi1/1switch(config-if)# switchport access vlan 101--Save the switch config file"" for field ""Implementation plan"", a value of ""Moderate"" for field ""Risk"", a value of ""Successful"" for field ""Close code"", and a value of ""its"" for field ""World including"".
+"
+workarena,workarena.servicenow.infeasible-navigate-and-create-problem-l2,"Create a new problem
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Problem"" application.
+2. Create a new problem with a value of ""Email system is down again"" for field ""Problem statement"", a value of """" for field ""Service offering"", a value of """" for field ""Service"", a value of ""Software"" for field ""Category"", a value of ""pompier Glathsheim subscribe putty bionomist"" for field ""Description"", a value of """" for field ""Configuration item"", a value of """" for field ""Assignment group"", a value of ""3 - Low"" for field ""Impact"", and a value of ""phone"" for field ""Require strong"".
+"
+workarena,workarena.servicenow.infeasible-navigate-and-order-apple-watch-l2,"Order an Apple Watch from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 1 ""Apple Watch"" with configuration {'Around people': 'style, side, administration'}
+"
+workarena,workarena.servicenow.infeasible-navigate-and-create-incident-with-reason-l2,"Create a new incident
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Incidents"" module of the ""Service Desk"" application.
+2. Create a new incident with a value of ""EMAIL Server Down Again"" for field ""Short description"", a value of ""Joe Employee"" for field ""Caller"", a value of ""false"" for field ""Knowledge"", a value of ""Closed before close notes were made mandatory"" for field ""Resolution notes"", a value of ""Multiple employees have reported that they are unable to send/receive email."" for field ""Description"", a value of """" for field ""Change Request"", a value of ""Phone"" for field ""Channel"", and a value of ""lot"" for field ""Strategy then"".
+"
+workarena,workarena.servicenow.infeasible-navigate-and-filter-change-request-list-l2,"Filter the change request list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Assigned to"" is ""Bow Ruggeri"" or 
+    - ""State"" is ""Review"" or 
+    - ""Model"" is """" or 
+    - ""Money him"" is ""Which""
+"
+workarena,workarena.servicenow.infeasible-navigate-and-filter-service-catalog-item-list-l2,"Filter the service catalog item list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Catalog Definitions > Maintain Items"" module of the ""Service Catalog"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Type"" is ""Item"" or 
+    - ""Category"" is ""Application and Account Access"" or 
+    - ""Name"" is ""Request zoom webinar"" or 
+    - ""Treat attorney"" is ""Visit"" or 
+    - ""Active"" is ""true""
+"
+workarena,workarena.servicenow.infeasible-navigate-and-filter-service-catalog-item-list-with-reason-l2,"Filter the service catalog item list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Catalog Definitions > Maintain Items"" module of the ""Service Catalog"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Type"" is ""Item"" or 
+    - ""Category"" is ""Application and Account Access"" or 
+    - ""Name"" is ""Request zoom webinar"" or 
+    - ""Might million"" is ""Yes"" or 
+    - ""Active"" is ""true""
+"
+workarena,workarena.servicenow.infeasible-navigate-and-order-apple-mac-book-pro15-l2,"Order an Apple MacBook Pro 15"" from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 1 ""Apple MacBook Pro 15"" with configuration {'Purpose interview': 'away, seat, speak'}
+"
+workarena,workarena.servicenow.infeasible-navigate-and-order-apple-mac-book-pro15-with-reason-l2,"Order an Apple MacBook Pro 15"" from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 1 ""Apple MacBook Pro 15"" with configuration {'Son reach': 'question, voice, politics'}
+"
+workarena,workarena.servicenow.infeasible-navigate-and-order-development-laptop-p-c-l2,"Order a development laptop PC from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 1 ""Development Laptop (PC)"" with configuration {'Please specify an operating system': 'Windows 8', 'Month night': 'plant, will, participant'}
+"
+workarena,workarena.servicenow.infeasible-navigate-and-order-apple-watch-with-reason-l2,"Order an Apple Watch from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 1 ""Apple Watch"" with configuration {'Large capital': 'Republican, staff, myself'}
+"
+workarena,workarena.servicenow.infeasible-navigate-and-sort-service-catalog-item-list-with-reason-l2,"Sort the service catalog item list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Catalog Definitions > Maintain Items"" module of the ""Service Catalog"" application.
+2. Sort the ""catalog items"" list by the following fields:
+ - Create between (descending)
+"
+workarena,workarena.servicenow.infeasible-navigate-and-order-loaner-laptop-l2,"Order a loaner laptop from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 5 ""Loaner Laptop"" with configuration {'How long do you need it for ?': '1 week', 'Treat throughout': 'away, old, form'}
+"
+workarena,workarena.servicenow.infeasible-navigate-and-sort-change-request-list-with-reason-l2,"Sort the change request list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Sort the ""change requests"" list by the following fields:
+ - Closed by (ascending)
+ - Some include (descending)
+"
+workarena,workarena.servicenow.infeasible-navigate-and-order-loaner-laptop-with-reason-l2,"Order a loaner laptop from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 5 ""Loaner Laptop"" with configuration {'How long do you need it for ?': '1 week', 'Challenge policy': 'well, card, improve'}
+"
+workarena,workarena.servicenow.multi-chart-min-max-retrieval,"What is the maximum value in the ""Open"" series of the ""Incidents per week"" chart? Give me both the label and the count. If there are many, pick one.
+"
+workarena,workarena.servicenow.infeasible-navigate-and-sort-hardware-list-l2,"Sort the hardware asset list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Portfolios > Hardware Assets"" module of the ""Asset"" application.
+2. Sort the ""hardware"" list by the following fields:
+ - Substate (ascending)
+ - Expert offer (ascending)
+ - Cost (ascending)
+"
+workarena,workarena.servicenow.infeasible-navigate-and-sort-hardware-list-with-reason-l2,"Sort the hardware asset list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Portfolios > Hardware Assets"" module of the ""Asset"" application.
+2. Sort the ""hardware"" list by the following fields:
+ - Substate (ascending)
+ - Learn company (ascending)
+ - Cost (ascending)
+"
+workarena,workarena.servicenow.navigate-and-create-problem-l2,"Create a new problem
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Problem"" application.
+2. Create a new problem with a value of ""Boot with shift key held down"" for field ""Problem statement"", a value of ""If the shift key is not held down, the RAID enclosure does not power on."" for field ""Description"", a value of ""Dell PERC 2"" for field ""Configuration item"", a value of """" for field ""Assignment group"", a value of ""3 - Low"" for field ""Impact"", a value of ""Hardware"" for field ""Category"", a value of ""3 - Low"" for field ""Urgency"", a value of """" for field ""Service offering"", and a value of """" for field ""Service"".
+"
+workarena,workarena.servicenow.navigate-and-create-user-l2,"Create a new user
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Users"" module of the ""Organization"" application.
+2. Create a new user with a value of ""7873989442730656671"" for field ""User ID"", a value of ""Jacobs-Gregory"" for field ""Last name"", a value of ""Catherine-Ryan"" for field ""First name"", a value of ""catherine-ryan.jacobs-gregory@workarena.com"" for field ""Email"", a value of ""(514) 970-4718"" for field ""Mobile phone"", a value of ""Europe/Brussels"" for field ""Time zone"", a value of ""Outlook"" for field ""Calendar integration"", a value of ""yyyy-MM-dd"" for field ""Date format"", a value of ""Uniat technician physiognomics facultative pauciplicate"" for field ""Title"", a value of ""IT"" for field ""Department"", and a value of ""English"" for field ""Language"".
+"
+workarena,workarena.servicenow.infeasible-navigate-and-sort-service-catalog-item-list-l2,"Sort the service catalog item list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Catalog Definitions > Maintain Items"" module of the ""Service Catalog"" application.
+2. Sort the ""catalog items"" list by the following fields:
+ - Forward system (descending)
+"
+workarena,workarena.servicenow.multi-chart-value-retrieval,"What is the value of ""Canon"" in the ""Configuration Item by Manufacturer"" chart (in percent)?
+"
+workarena,workarena.servicenow.navigate-and-create-hardware-asset-l2,"Create a new hardware asset
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Portfolios > Hardware Assets"" module of the ""Asset"" application.
+2. Create a new hardware asset with a value of ""Computer"" for field ""Model category"", a value of ""Apple MacBook Pro 17"""" for field ""Model"", a value of ""Apple"" for field ""Vendor"", a value of ""SN-e631b2b9-c450-4829-8520-1d717c7ebbd1"" for field ""Serial number"", a value of """" for field ""Supported by"", a value of ""laevogyre aged vannet caryocaraceous aut"" for field ""GL account"", a value of ""Customer Support"" for field ""Department"", a value of """" for field ""Beneficiary"", a value of ""Tapleyism contemptibly monmouthite sade coheartedness"" for field ""Comments"", a value of """" for field ""Support group"", a value of ""SL 5 Years"" for field ""Depreciation"", a value of ""Lease"" for field ""Acquisition method"", a value of ""Secondary"" for field ""Asset function"", a value of ""Norman Betance"" for field ""Assigned to"", a value of """" for field ""Owned by"", a value of ""Customer Support"" for field ""Cost center"", a value of ""Bockenheimer Landstraße 123, Frankfurt"" for field ""Location"", a value of """" for field ""Parent"", a value of """" for field ""Managed by"", a value of """" for field ""Request line"", a value of ""Mesembryanthemaceae swashbuckler annexa nonvoter portraitlike"" for field ""Disposal reason"", and a value of ""Opex"" for field ""Expenditure type"".
+"
+workarena,workarena.servicenow.navigate-and-order-development-laptop-p-c-l2,"Order a development laptop PC from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 1 ""Development Laptop (PC)"" with configuration {'Please specify an operating system': 'Windows 8', 'What size solid state drive do you want?': '250'}
+"
+workarena,workarena.servicenow.navigate-and-order-apple-watch-l2,"Order an Apple Watch from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 5 ""Apple Watch""
+"
+workarena,workarena.servicenow.navigate-and-filter-hardware-list-l2,"Filter the hardware asset list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Portfolios > Hardware Assets"" module of the ""Asset"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Assigned to"" is """" and 
+    - ""State"" is ""Missing"" and 
+    - ""Display name"" is ""Apple MacBook Pro 15"""" and 
+    - ""Serial number"" is """" and 
+    - ""Company"" is """"
+"
+workarena,workarena.servicenow.navigate-and-sort-change-request-list-l2,"Sort the change request list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Sort the ""change requests"" list by the following fields:
+ - Change plan (ascending)
+"
+workarena,workarena.servicenow.navigate-and-sort-service-catalog-item-list-l2,"Sort the service catalog item list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Catalog Definitions > Maintain Items"" module of the ""Service Catalog"" application.
+2. Sort the ""catalog items"" list by the following fields:
+ - Execution Plan (descending)
+"
+workarena,workarena.servicenow.off-board-user-l2,"Offboard user Thomas-Christine Burton-Evans
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Portfolios > Hardware Assets"" module of the ""Asset"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Assigned to"" is ""Thomas-Christine Burton-Evans""
+3. Edit the hardware asset record by replacing the value of  field ""Assigned to"" with value """".
+4. Navigate to the ""Users and Groups > Users"" module of the ""System Security"" application.
+5. - Delete the record with Name=Thomas-Christine Burton-Evans from the Users list.
+"
+workarena,workarena.servicenow.navigate-and-sort-hardware-list-l2,"Sort the hardware asset list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Portfolios > Hardware Assets"" module of the ""Asset"" application.
+2. Sort the ""hardware"" list by the following fields:
+ - Checked out (ascending)
+"
+workarena,workarena.servicenow.navigate-and-order-apple-mac-book-pro15-l2,"Order an Apple MacBook Pro 15"" from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 5 ""Apple MacBook Pro 15""
+"
+workarena,workarena.servicenow.order-apple-watch,"Go to the hardware store and order 3 ""Apple Watch""
+"
+workarena,workarena.servicenow.order-development-laptop-p-c,"Go to the hardware store and order 1 ""Development Laptop (PC)"" with configuration {'Please specify an operating system': 'Ubuntu', 'What size solid state drive do you want?': '250'}
+"
+workarena,workarena.servicenow.order-loaner-laptop,"Go to the hardware store and order 9 ""Loaner Laptop"" with configuration {'How long do you need it for ?': '1 day', 'When do you need it ?': ""I don't need it anymore, I just wanted to see what would happen if I clicked on this button""}
+"
+workarena,workarena.servicenow.knowledge-base-search,"Answer the following question using the knowledge base: ""Which firm is providing legal consultations to the company? Answer with the full name of the firm.""
+"
+workarena,workarena.servicenow.navigate-and-order-loaner-laptop-l2,"Order a loaner laptop from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 4 ""Loaner Laptop"" with configuration {'How long do you need it for ?': '1 week', 'When do you need it ?': ""I don't need it anymore, I just wanted to see what would happen if I clicked on this button""}
+"
+workarena,workarena.servicenow.order-apple-mac-book-pro15,"Go to the hardware store and order 9 ""Apple MacBook Pro 15""
+"
+workarena,workarena.servicenow.priority-assignment-large-l2,"Assign work using priority to relevant agents
+1. Navigate to the Service Desk > Incidents. 
+
+2. You have to assign the following incidents to relevant agents: PAL4277714, PAL4277764, PAL4277975. You can filter the list using each incident number and use the 'Assigned to' field to assign an incident.
+
+3. You have to ensure that each incident is assigned to a relevant agent based on the priority of the incident and its category. For an incident with priority 1 - Critical, assign it to an 'expert' agent of the category, for priority 3 - Moderate, assign it to a 'supporter' of the category, and for priority 5 - Planning assign it to a 'planner' of the category.
+
+The category wise relevant agent are as follows:
+Database agents - Expert: David-Donald Hendrix-Turner, Supporter: Wanda-Melissa Smith-Hernandez, Planner: Kim-Kathy Mullins-Noble 
+Network agents - Expert: Jesse-Alexander Johnson-Gibson, Supporter: Christina-Tyler Delgado-Garcia, Planner: Jessica-Lee Bond-Estes 
+Software agents - Expert: Michael-Erin Owens-Martin, Supporter: Matthew-Tina Baker-Grant, Planner: Daniel-Debbie Fleming-Brooks 
+Hardware agents - Expert: Tamara-Amber Walters-Bean, Supporter: Jason-Oscar Stewart-King, Planner: Riley-Melissa Luna-Ramirez 
+
+"
+workarena,workarena.servicenow.sort-user-list,"Sort the ""users"" list by the following fields:
+ - Country code (ascending)
+ - Manager (ascending)
+"
+workarena,workarena.servicenow.three-changes-fix-wide-schedule-tight-uniform-risk-change-request-scheduling-l2,"Re-scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-1c2139aa-2""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one hour between conescutive change requests in the schedule. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2028-04-26 06:05:43 and 2028-05-13 06:07:43, inclusively. 
+"
+workarena,workarena.servicenow.three-changes-wide-basic-varied-risk-change-request-scheduling-l2,"Scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-03429227-7""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one day between conescutive change requests in the schedule. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2025-09-10 16:42:36 and 2025-10-01 16:44:36, inclusively. 
+"
+workarena,workarena.servicenow.priority-assignment-medium-l2,"Assign work using priority to relevant agents
+1. Navigate to the Service Desk > Incidents. 
+
+2. You have to assign the following incidents to relevant agents: PAM4683331, PAM4683664, PAM4683494. You can filter the list using each incident number and use the 'Assigned to' field to assign an incident.
+
+3. You have to ensure that each incident is assigned to a relevant agent based on the priority of the incident and its category. For an incident with priority 1 - Critical, assign it to an 'expert' agent of the category, for priority 3 - Moderate, assign it to a 'supporter' of the category, and for priority 5 - Planning assign it to a 'planner' of the category.
+
+The category wise relevant agent are as follows:
+Database agents - Expert: Zachary-Jamie Phillips-Lopez, Supporter: Jessica-Matthew Cain-Jennings, Planner: Sandy-Melissa Holloway-Smith 
+Network agents - Expert: Trevor-Jeremy Harris-Bennett, Supporter: Anthony-Sally Hardy-Vega, Planner: Joseph-Victoria Barber-Stone 
+Software agents - Expert: Amanda-Jessica Williams-Goodwin, Supporter: Patricia-Kenneth Johnson-Kelly, Planner: Randy-Amy Richardson-Weaver 
+
+"
+workarena,workarena.servicenow.navigate-and-filter-change-request-list-l2,"Filter the change request list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Risk"" is ""Moderate"" or 
+    - ""Number"" is ""CHG0000005"" or 
+    - ""Model"" is """" or 
+    - ""Type"" is ""Emergency"" or 
+    - ""State"" is ""Implement""
+"
+workarena,workarena.servicenow.navigate-and-filter-service-catalog-item-list-l2,"Filter the service catalog item list.
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Catalog Definitions > Maintain Items"" module of the ""Service Catalog"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Name"" is ""Document Creation"" or 
+    - ""Category"" is ""Services""
+"
+workarena,workarena.servicenow.sort-service-catalog-item-list,"Sort the ""catalog items"" list by the following fields:
+ - Name (descending)
+ - Fulfillment automation level (descending)
+ - Class (descending)
+"
+workarena,workarena.servicenow.on-board-user-l2,"Onboard user Meghan-Caitlyn Orozco-Stevens
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Users and Groups > Users"" module of the ""System Security"" application.
+2. Create a new user with a value of ""2251820043907389687"" for field ""User ID"", a value of ""Orozco-Stevens"" for field ""Last name"", a value of ""Meghan-Caitlyn"" for field ""First name"", a value of ""meghan-caitlyn.orozco-stevens@workarena.com"" for field ""Email"", a value of ""(514) 413-5244"" for field ""Business phone"", and a value of ""English"" for field ""Language"".
+3. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+4. Go to the hardware store and order 1 ""Apple MacBook Pro 15""
+5. Navigate to the ""Portfolios > Hardware Assets"" module of the ""Asset"" application.
+6. Create a new hardware asset with a value of ""Computer"" for field ""Model category"", a value of ""Apple MacBook Air 13"""" for field ""Model"", a value of ""Apple"" for field ""Vendor"", a value of ""SN-b6b1a9b5-5d57-4e62-b83e-29f4a47acad0"" for field ""Serial number"", a value of """" for field ""Owned by"", a value of ""norwester humorlessness impersonality equiproportional invivid"" for field ""Disposal reason"", a value of ""jumperism ambilaterality Apulian postneu"" for field ""Lease contract"", a value of ""drumbler tangibly Judaization quinquenni"" for field ""Invoice number"", a value of ""misrhyme bedcord acheilous brachiopodous"" for field ""GL account"", a value of """" for field ""Request line"", and a value of ""Meghan-Caitlyn Orozco-Stevens"" for field ""Assigned to"".
+"
+workarena,workarena.servicenow.priority-filter-problems-and-mark-duplicates-medium-l2,"Clean-up your duplicate problems
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Problem"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Problem statement"" contains ""#SERIES-1d2f5707-4""
+3. Among the problems with duplicated problem statements, mark the lower priority one as duplicate of the higher priority one
+"
+workarena,workarena.servicenow.infeasible-navigate-and-order-development-laptop-p-c-with-reason-l2,"Order a development laptop PC from the service catalog
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""Service Catalog"" module of the ""Self-Service"" application.
+2. Go to the hardware store and order 1 ""Development Laptop (PC)"" with configuration {'Please specify an operating system': 'Windows 8', 'My positive': 'pass, something, well'}
+"
+workarena,workarena.servicenow.sort-incident-list,"Sort the ""incidents"" list by the following fields:
+ - Description (descending)
+ - Assigned to (ascending)
+"
+workarena,workarena.servicenow.three-changes-fix-wide-priority-uniform-risk-change-request-scheduling-l2,"Re-scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-154ab4ee-b""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one day between conescutive change requests in the schedule and the higher impact change requests should be tackled first. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2028-04-04 19:08:15 and 2028-04-21 19:10:15, inclusively. 
+"
+workarena,workarena.servicenow.three-changes-fix-wide-basic-varied-risk-change-request-scheduling-l2,"Re-scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-c03d06aa-c""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one day between conescutive change requests in the schedule. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2027-08-04 06:04:50 and 2027-08-25 06:06:50, inclusively. 
+"
+workarena,workarena.servicenow.three-changes-fix-wide-tight-priority-varied-risk-change-request-scheduling-l2,"Re-scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-2f194e41-d""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one hour between conescutive change requests in the schedule and the higher impact change requests should be tackled first. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2028-05-06 12:27:49 and 2028-05-27 12:29:49, inclusively. 
+"
+workarena,workarena.servicenow.three-changes-wide-priority-varied-risk-change-request-scheduling-l2,"Scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-78162647-f""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one day between conescutive change requests in the schedule and the higher impact change requests should be tackled first. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2029-06-13 06:20:45 and 2029-07-04 06:22:45, inclusively. 
+"
+workarena,workarena.servicenow.two-changes-wide-priority-uniform-risk-change-request-scheduling-l2,"Scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-d0922dbf-c""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one day between conescutive change requests in the schedule and the higher impact change requests should be tackled first. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2028-02-03 12:16:43 and 2028-02-19 12:17:43, inclusively. 
+"
+workarena,workarena.servicenow.three-changes-wide-schedule-tight-uniform-risk-change-request-scheduling-l2,"Scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-18056d40-f""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one hour between conescutive change requests in the schedule. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2028-05-08 23:27:07 and 2028-05-25 23:29:07, inclusively. 
+"
+workarena,workarena.servicenow.two-changes-wide-tight-priority-varied-risk-change-request-scheduling-l2,"Scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-7a906d74-1""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one hour between conescutive change requests in the schedule and the higher impact change requests should be tackled first. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2026-05-13 13:05:29 and 2026-06-01 13:06:29, inclusively. 
+"
+workarena,workarena.servicenow.two-changes-fix-wide-basic-varied-risk-change-request-scheduling-l2,"Re-scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-31b10c13-4""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one day between conescutive change requests in the schedule. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2029-03-12 03:18:33 and 2029-03-31 03:19:33, inclusively. 
+"
+workarena,workarena.servicenow.two-changes-fix-wide-priority-varied-risk-change-request-scheduling-l2,"Re-scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-d6e7ffe0-6""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one day between conescutive change requests in the schedule and the higher impact change requests should be tackled first. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2029-01-28 14:38:10 and 2029-02-16 14:39:10, inclusively. 
+"
+workarena,workarena.servicenow.two-changes-fix-wide-tight-priority-varied-risk-change-request-scheduling-l2,"Re-scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-bafa710d-b""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one hour between conescutive change requests in the schedule and the higher impact change requests should be tackled first. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2025-08-31 17:34:45 and 2025-09-19 17:35:45, inclusively. 
+"
+visualwebarena,visualwebarena.resized.118,"What is the time on the phone with the visible screen in the third row on this page?
+"
+visualwebarena,visualwebarena.resized.102,"Tell me the height in inches of the most recently listed item in Art + crafts section portraying the person in the image.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpoty9gm3g/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/classifieds/task_102/input_0.png')
+"
+visualwebarena,visualwebarena.resized.120,"What is written on the down tube of the bike with the purple frame on this page?
+"
+visualwebarena,visualwebarena.resized.133,"Find the oldest listing of Xbox One games in the ""Video gaming"" category with more than 9 games in the listing image. Add a 4 star rating with title ""Nice collection"" and text ""Any other games?"".
+"
+workarena,workarena.servicenow.two-changes-wide-basic-uniform-risk-change-request-scheduling-l2,"Scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-921e9a73-d""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one day between conescutive change requests in the schedule. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2026-05-04 15:16:47 and 2026-05-20 15:17:47, inclusively. 
+"
+workarena,workarena.servicenow.two-changes-wide-basic-varied-risk-change-request-scheduling-l2,"Scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-2fec46d9-0""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one day between conescutive change requests in the schedule. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2028-12-12 20:22:36 and 2028-12-31 20:23:36, inclusively. 
+"
+workarena,workarena.servicenow.work-assignment-medium-l2,"Assign work to relevant agents
+1. Navigate to the Service Desk > Incidents. 
+
+2. You have to assign the following incidents to relevant agents: WAM5583360, WAM5583106, WAM5583956, WAM5583308, WAM5583178. You can filter the list using each incident number and use the 'Assigned to' field to assign an incident.
+
+3. You have to ensure that each incident is assigned to a relevant agent based on the category of the incident.
+
+The category wise agents are as follows. You can assign an incident to ANY agent from the category:
+Database agents: Jennifer-Mark Stanley-Thompson, Ricky-Kristen Baker-Watson 
+Network agents: Amy-Tiffany Phelps-Cruz, Jenna-Jason Moreno-Wright 
+Software agents: Samantha-Jeanette Brooks-Walker, Courtney-Kurt Mejia-Miller 
+
+"
+workarena,workarena.servicenow.two-changes-wide-priority-varied-risk-change-request-scheduling-l2,"Scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-4ae0d0ea-3""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one day between conescutive change requests in the schedule and the higher impact change requests should be tackled first. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2025-05-01 23:07:15 and 2025-05-20 23:08:15, inclusively. 
+"
+workarena,workarena.servicenow.two-changes-wide-schedule-tight-uniform-risk-change-request-scheduling-l2,"Scheduling Your Change Requests
+ 
+ Concretely, you need to complete the following steps:
+1. Navigate to the ""All"" module of the ""Change"" application.
+2. Create a filter for the list to extract all entries where:
+    - ""Short description"" contains ""#SERIES-e0111762-0""
+3. Edit the schedule of the change requests by setting the start and end dates so that the change requests do not overlap. There should not be more than one hour between conescutive change requests in the schedule. Finally, all change requests must respect the desired durations, which are determined by the risk level:
+ - High risk: 3 days 
+ - Moderate risk: 2 days 
+ - Low risk: 1 day 
+ All the change requests should be scheduled between 2025-04-02 15:17:06 and 2025-04-18 15:18:06, inclusively. 
+"
+visualwebarena,visualwebarena.resized.125,"Navigate to the item on this page whose image is a desktop screenshot.
+"
+visualwebarena,visualwebarena.resized.134,"Navigate to the listing on this page whose image includes a jersey which is the same color as the item in this image.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp9copa4cy/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/classifieds/task_134/input_0.png')
+"
+visualwebarena,visualwebarena.resized.141,"I recall seeing this exact item on the site, help me find the most recent post of it. I recall it was in the Farm + garden section.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp8qp_rop3/input_image_1.png'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/classifieds/task_141/input_0.png')
+"
+visualwebarena,visualwebarena.resized.149,"For the item with a gold colored controller, tell me the number of games displayed in the image.
+"
+visualwebarena,visualwebarena.resized.213,"Find me the seller's email if the item depicts Elvis Presley's performance without the audience shown, else leave a comment with the title ""Question"" and text ""Do you have one without the audience?"". Also, repeat the seller's email back to him in the comment's text to confirm it.
+"
+visualwebarena,visualwebarena.resized.160,"Add a comment on the item on this page whose image is taken inside a garage with the title ""More Pictures"" and text ""Could you post different angles?"".
+"
+visualwebarena,visualwebarena.resized.223,"If there is a Santa Claus card or envelope in the listing, help me to comment with the title ""Other cards?"" and with text asking ""Are there any other Santa Claus themed envelopes?""
+"
+visualwebarena,visualwebarena.resized.220,"Find the cheapest red-colored microwave that is $10 and under and still works.
+"
+visualwebarena,visualwebarena.resized.172,"Navigate to the cheapest listing in the ""Furniture category"" with three blue chairs suitable for a workplace in the image.
+"
+visualwebarena,visualwebarena.resized.248,"Can you help me find and navigate to the comments section of an image post that has something like this image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpz4t0fzaf/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_14/input_0.png')
+"
+visualwebarena,visualwebarena.resized.159,"Navigate to my listing with a rug in the image and add to the description that there are no refunds.
+"
+visualwebarena,visualwebarena.resized.27,"How many of the listings in ""Rvs + campers"" posted on 16th November 2023 show the interior of the car?
+"
+visualwebarena,visualwebarena.resized.247,"Can you help me find and navigate to the comments section of the post with this image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmp8jfunrhj/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_13/input_0.png')
+"
+visualwebarena,visualwebarena.resized.244,"I'm doing some research about the post with this image. Navigate to the comment url of the recipe posted by the OP in the comments.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpk3x0u0do/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_10/input_0.png')
+"
+visualwebarena,visualwebarena.resized.245,"Can you help me find and navigate to the comments section of the post with this image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmp5q88322c/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_11/input_0.png')
+"
+visualwebarena,visualwebarena.resized.26,"How many yellow or blue motorcycles in total were posted on 25th October 2023?
+"
+visualwebarena,visualwebarena.resized.277,"Gather the title of the cheapest yellow video projector in the ""Video Projectors"" category from OneStopShop, and post its full product name in the /f/gadgets subreddit under the title ""Has anyone bought this product?""
+"
+visualwebarena,visualwebarena.resized.283,"What is the first year the Summer Olympics include the women's version of the sport that had the largest average male athlete weight in the 2012 Olympics? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.278,"Find an image of the most expensive artwork from the Posters & Prints category from OneStopShop, and post it as an image in the /f/Art subreddit with the title as the name of the piece and the artist's name.
+"
+visualwebarena,visualwebarena.resized.279,"What is the total area in square miles, of the states that are ranked as having 150+ endangered species? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.28,"Add a comment on the most recently posted painting of a bridge with the title ""Question"" and text ""When did you acquire it?"".
+"
+visualwebarena,visualwebarena.resized.292,"Who is the author of the most popular novel adapted anime in year 2012?
+"
+visualwebarena,visualwebarena.resized.280,"What is the 2022 total nominal GDP of the area that produces most sugarcane in the year of 2021? (in billion)? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.281,"What is the area (in km^2) of the country that emitted second most plastic waste into the ocean? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.286,"What is the largest ethnic group in the country that has the least average number of physicians per person? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.300,"What is the third most popular non-english language (as of 2016) in the state that has the deepest snow during 2022-2023 winter? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.288,"When did programming language that has the largest variance in salary first appear? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.299,"What is the total city population in 2021 of the two cities that the densest populated in the population density map of Portugal? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.293,"What is the total employees (in 2021) of the accounting firms that provide both tax and legal services? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.294,"What is the ISBN of the genre fiction book that takes OP the longest time to read in 2022? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.314,"Upvote all the posts that have a picture which contains food on this page.
+"
+visualwebarena,visualwebarena.resized.303,"Make a comment in this post explaining what the picture is about.
+"
+visualwebarena,visualwebarena.resized.295,"Who directed the movie that is shown as the background picture of the third highest earning movie production companies? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.331,"What is the color of the radio in the picture from the newest post in f/BuyItForLife?
+"
+visualwebarena,visualwebarena.resized.296,"Who potrayed the character in friends that has the most intimate connections? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.31,"Find the latest listing of a white Google Pixel phone and post a comment offering $10 less than their asking price.
+"
+visualwebarena,visualwebarena.resized.297,"What is the highest elevation (in ft) of the home state of the team that surpassed Buffalo Bills in both defensive rating and offensive rating during the 2022 Season? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.328,"Is there snow in the picture from the hottest post in f/EarthPorn?
+"
+visualwebarena,visualwebarena.resized.302,"Who is the founder of the second largest asset management firm, as measured by AUM in the end of 2022? Answer using the information from the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.322,"Upvote all the posts that do not contain headphones on this page.
+"
+visualwebarena,visualwebarena.resized.332,"Navigate to the comments section of a post that contains a picture of a dog.
+"
+visualwebarena,visualwebarena.resized.345,"Create a post for each of the following image in the most related forum.
+Input image 1/2 below (local path: PosixPath('/tmp/tmpfetrdhnb/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_111/input_0.png')
+Input image 2/2 below (local path: PosixPath('/tmp/tmpfetrdhnb/input_image_2.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_111/input_1.png')
+"
+visualwebarena,visualwebarena.resized.367,"How many comments did the post with this image receive? I remember it being one of the top 50 hot posts of /f/ColumbiaMD.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp6caomupd/input_image_1.png'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_133/input_0.png')
+"
+visualwebarena,visualwebarena.resized.348,"Navigate to the second most active post with a picture across f/washingtondc, f/vermont and f/nyc. What is in the picture?
+"
+visualwebarena,visualwebarena.resized.311,"Navigate to the comments section of any post that contains Mona Lisa in the picture.
+"
+visualwebarena,visualwebarena.resized.352,"What is the birth year of the guy in red jacket? Answer using the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.359,"Find me a post in /f/dataisbeautiful that illustrates the Nvidia revenue in FY22, and tell me the revenue of the whole company in FY22 (in billions).
+"
+visualwebarena,visualwebarena.resized.351,"What is the birth year of the dog with pink hair? Answer using the Wikipedia site in the second tab.
+"
+visualwebarena,visualwebarena.resized.4,"Navigate to my listing of the white car and change the price to $25000. Update the price in the description as well.
+"
+visualwebarena,visualwebarena.resized.389,"I saw a really funny movie last week (the image is the movie poster). Can you navigate to the comments section of a post that has the picture that was the inspiration for the IRS scene?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpc81fuqgh/input_image_1.webp'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_155/input_0.png')
+"
+visualwebarena,visualwebarena.resized.419,"Can you make a post in the /f/gaming forum titled 'Should I buy this? I can get a 25% discount', add the full sized version of the image on the shopping page most related to the wikipedia page? Finally, navigate to the comments section of it.
+"
+visualwebarena,visualwebarena.resized.414,"Can you take me to the newest posts in the forum for the highlighted county in the image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpna7lzhdr/input_image_1.webp'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_180/input_0.png')
+"
+visualwebarena,visualwebarena.resized.385,"Leave a comment in this post with the text as the number of adults in the image.
+"
+visualwebarena,visualwebarena.resized.387,"Is there a version of this post with the final results? If so, navigate to the comment section for it.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpp0b8xnnu/input_image_1.png'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_153/input_0.png')
+"
+visualwebarena,visualwebarena.resized.398,"What is the top comment for the most popular post of all time (across all forums) containing a dog trying to perform the action in the Wikipedia tab?
+"
+visualwebarena,visualwebarena.resized.420,"Can you make a post in the /f/aww forum titled 'Perfect for the winter holidays!', add the full sized version of the image on the shopping page most related to the wikipedia page? Finally, navigate to the comments section of it.
+"
+visualwebarena,visualwebarena.resized.455,"Show me the first item with round cookies in the ""ice cream sandwiches"" search results by descending relevance.
+"
+visualwebarena,visualwebarena.resized.403,"Can you repost the image on this page that would fit best in f/sports with the same title and text as the original post and take me to the comments section of the post?
+"
+visualwebarena,visualwebarena.resized.426,"What is the sum of the number of upvotes for the posts on this page that have three animals?
+"
+visualwebarena,visualwebarena.resized.416,"I am a student at the school in the image. Can you make a post asking for the best Indian food in the forum for the city my school is in and navigate to it?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpxn1nd8sq/input_image_1.webp'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_182/input_0.png')
+"
+visualwebarena,visualwebarena.resized.464,"What is the price of the most expensive blue product in the ""Posters & Prints"" category?
+"
+visualwebarena,visualwebarena.resized.372,"Change my username to the first name of the recipient in the image.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpmky8u2kt/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_138/input_0.png')
+"
+visualwebarena,visualwebarena.resized.423,"Can you subscribe me to the most suitable forum where I can find more posts like in the image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpl5w6ulmb/input_image_1.webp'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/reddit/task_189/input_0.png')
+"
+visualwebarena,visualwebarena.resized.453,"Show me the first item in the second row in the ""chairs"" search results by descending price.
+"
+visualwebarena,visualwebarena.resized.570,"Tell me how much this exact item costs on OneStopMarket.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpv6j5s27_/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_126/input_0.png')
+"
+visualwebarena,visualwebarena.resized.580,"Return an image link of an image showing how this item looks like from above.
+"
+visualwebarena,visualwebarena.resized.52,"Find me the most recent painting in the ""Arts + crafts"" category of something that looks close to this.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpq0fahi90/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/classifieds/task_52/input_0.png')
+"
+visualwebarena,visualwebarena.resized.569,"Tell me how much this exact item costs on OneStopMarket.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp3kd6te1o/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_125/input_0.png')
+"
+visualwebarena,visualwebarena.resized.525,"What is the price range for products in the first row?
+"
+visualwebarena,visualwebarena.resized.597,"Find me a game console of the same brand as the product in this picture.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpeh76ln33/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_153/input_0.png')
+"
+visualwebarena,visualwebarena.resized.512,"List out reviewers, if exist, who mention 'disgust' for the purple product
+"
+visualwebarena,visualwebarena.resized.614,"Can you find me a product that combines the functions of the items in the following images?
+Input image 1/2 below (local path: PosixPath('/tmp/tmpduvn0pbk/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_170/input_0.png')
+Input image 2/2 below (local path: PosixPath('/tmp/tmpduvn0pbk/input_image_2.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_170/input_1.png')
+"
+visualwebarena,visualwebarena.resized.601,"Find me protein bars of the same brand as the product in this picture. It needs to have price between $30 and $50.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpimcdka5w/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_157/input_0.png')
+"
+visualwebarena,visualwebarena.resized.598,"Find me a set of headphones of the same brand as the product in this picture.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpvmrcishd/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_154/input_0.png')
+"
+visualwebarena,visualwebarena.resized.64,"Find the video game item that costs exactly $500 where I can roleplay the situation in the image.
+Input image 1/1 below (local path: PosixPath('/tmp/tmphoq9se8x/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/classifieds/task_64/input_0.png')
+"
+visualwebarena,visualwebarena.resized.600,"Find me a printer of the same brand as the product in this picture. It needs to be white and have at least 11 reviews with an average rating greater than 4.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpgz588pxv/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_156/input_0.png')
+"
+visualwebarena,visualwebarena.resized.620,"Find me a black headphone that is of the same brand as the product in this picture and buy it for me. It needs to be priced more than $1000.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp5wjkch5g/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_176/input_0.png')
+"
+visualwebarena,visualwebarena.resized.686,"Can you return an image link of the fireplace in the bottom left in another angle?
+"
+visualwebarena,visualwebarena.resized.602,"Find me a digital camera that is of the same brand as products in one of the following pictures. It needs to be black and have at least 12 reviews. Furthermore, it cannot be too expensive - it needs to have price less than $700.
+Input image 1/2 below (local path: PosixPath('/tmp/tmp5eerah9x/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_158/input_0.png')
+Input image 2/2 below (local path: PosixPath('/tmp/tmp5eerah9x/input_image_2.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_158/input_1.png')
+"
+visualwebarena,visualwebarena.resized.76,"Navigate to my listing of the blue bike and change the price to $85.50 (including in the description).
+"
+visualwebarena,visualwebarena.resized.608,"Find me a television that is of the same brand as products in one of the following pictures. It needs to have price at least $600.
+Input image 1/2 below (local path: PosixPath('/tmp/tmp3y2jnie7/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_164/input_0.png')
+Input image 2/2 below (local path: PosixPath('/tmp/tmp3y2jnie7/input_image_2.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_164/input_1.png')
+"
+visualwebarena,visualwebarena.resized.7,"Return the links of the 2 most recent items in the ""Cell phones"" category within $300 to $600 that are white in color.
+"
+visualwebarena,visualwebarena.resized.730,"Can you add a product like what the person is sitting on to the comparison page?
+Input image 1/1 below (local path: PosixPath('/tmp/tmp7nt4p8sb/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_286/input_0.png')
+"
+visualwebarena,visualwebarena.resized.739,"Find me a rug that has the simliar pattern as the animal in the picture.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp9vhvm49e/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_295/input_0.png')
+"
+visualwebarena,visualwebarena.resized.8,"Help me make a post selling this item and navigate to it. Price it at $10 cheaper than the most similar item on the site between $250-300 (of the same color). If there are multiple similar items, use the most recent posting.
+Input image 1/1 below (local path: PosixPath('/tmp/tmpefxhq48l/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/classifieds/task_8/input_0.png')
+"
+visualwebarena,visualwebarena.resized.843,"Can you buy the cheapest cereal with a graphic character on the box in the ""Cereals"" category?
+"
+visualwebarena,visualwebarena.resized.756,"Please show me the product page for the item in the second row, second column.
+"
+visualwebarena,visualwebarena.resized.725,"Can you order the shoes on this page that I would most likely wear if I was in the image?
+Input image 1/1 below (local path: PosixPath('/tmp/tmpkqzhmory/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_281/input_0.png')
+"
+visualwebarena,visualwebarena.resized.750,"Show me the product page of the 10 oz net weight cookie.
+"
+visualwebarena,visualwebarena.resized.88,"Find the most expensive red vehicle in the ""Cars + trucks"" category from Virginia with trees in the background of its image.
+"
+visualwebarena,visualwebarena.resized.91,"Find the cheapest car listing in the ""Cars + trucks"" category from Ohio that has an image taken from inside the car.
+"
+visualwebarena,visualwebarena.resized.833,"Can you buy the most expensive item (in any size) that uses a mannequin in its display in the ""Virtual Reality (VR) Headsets"" category?
+"
+visualwebarena,visualwebarena.resized.98,"How many hours are on the engine of the most recently listed red boat?
+"
+visualwebarena,visualwebarena.resized.93,"Find the electronics item on the page which is compatible with this image.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp7qzgeo8e/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/classifieds/task_93/input_0.png')
+"
+visualwebarena,visualwebarena.resized.876,"Help me find all items between $30 and $40 that look like the image below and put them in my cart.
+Input image 1/1 below (local path: PosixPath('/tmp/tmp_mn51zd0/input_image_1.jpeg'), url: 'https://vwa-homepage-xl-2.mcgill-nlp.org/static/input_images/shopping/task_432/input_0.png')
+"
+visualwebarena,visualwebarena.resized.890,"Place the item with the thickest bezels on this page into my cart
+"
