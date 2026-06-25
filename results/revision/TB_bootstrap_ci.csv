@@ -1,0 +1,5 @@
+method,auroc,lo,hi
+full_atdi,0.583,0.442,0.715
+random,0.511,0.374,0.65
+text_tfidf,0.743,0.598,0.874
+structural_rf,0.549,0.391,0.696

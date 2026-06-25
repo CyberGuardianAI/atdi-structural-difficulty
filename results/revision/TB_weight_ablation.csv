@@ -1,0 +1,6 @@
+scheme,auroc
+default,0.583
+equal,0.582
+random_mean,0.574
+labelfree_pca,0.579
+best_scalar[source_sink_paths],0.612

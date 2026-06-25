@@ -1,0 +1,14 @@
+method,auroc,cv_r2,spearman
+text_tfidf,0.743,0.101,
+min_required_steps_only,0.587,,-0.193
+instruction_length_tokens_only,0.584,,-0.195
+full_atdi,0.583,,-0.104
+dependency_depth_only,0.563,,-0.195
+search_burden_only,0.557,,-0.019
+structural_gradient_boosting,0.557,-0.328,
+unweighted_structural_index,0.554,,-0.052
+structural_random_forest,0.549,-0.073,
+random_score_control,0.527,,-0.024
+safety_exposure_only,0.522,,-0.027
+num_tools_only,0.518,,0.133
+structural_ridge,0.503,-0.154,

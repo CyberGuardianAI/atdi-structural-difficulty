@@ -68,13 +68,14 @@ def fig_predictivity():
         ("SWE-bench\n(code)",       0.640, 0.585, 0.690, 0.696, "ridge", 0.516),
         ("AgentDojo\n(security)",   0.682, 0.636, 0.725, 0.913, "text",  0.516),
         ("AgentDojo\n(user-only)",  0.554, 0.414, 0.685, 0.712, "RF",    0.504),
+        ("Terminal-Bench\n(terminal/OS)", 0.583, 0.442, 0.715, 0.743, "text", 0.527),
         ("WorkArena\n(workflow)",   0.788, 0.706, 0.867, 0.868, "text",  0.530),
         ("WebArena\n(web nav.)",    0.525, 0.408, 0.650, 0.554, "text",  0.520),
         ("VisualWebArena\n(visual)",0.509, 0.430, 0.589, 0.705, "RF",    0.580),
     ]
     df = pd.DataFrame(rows, columns=["scope", "atdi", "lo", "hi", "best", "best_nm", "random"])
     x = list(range(len(df)))
-    fig, ax = plt.subplots(figsize=(7.2, 3.0))
+    fig, ax = plt.subplots(figsize=(8.6, 3.0))
     w = 0.38
     err = [df["atdi"] - df["lo"], df["hi"] - df["atdi"]]
     ax.bar([i - w/2 for i in x], df["atdi"], w, yerr=err, capsize=3,

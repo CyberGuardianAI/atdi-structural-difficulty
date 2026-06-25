@@ -1,0 +1,2 @@
+scope,n,auc_text,auc_struct,auc_both,d_auc,r2_text,r2_struct,r2_both,r2_resid
+terminalbench,89,0.743,0.549,0.548,-0.195,0.101,-0.073,-0.077,-0.077
