@@ -1,199 +1,25 @@
-# ATDI Full Benchmark Suite
+# ATDI · LLM 智能体基准的难度归因
 
-这是用于论文 **Model-Free Difficulty Diagnostics for LLM-Agent Benchmarks** 的完整本地代码包。
+**论文** · Intrinsic or Emergent? Measuring the Explanatory Limits of Static Task Structure in LLM-Agent Benchmarks  
+**发布** · AAAI 2027 Camera-Ready 公开复现代码与数据
 
-核心目标不是运行 LLM agent，而是：
+ATDI 将任务映射为 23 个静态结构字段。研究使用七个基准的 13,879 个 canonical 任务，以及 102,109 个已观测的任务–运行结果。嵌套交叉验证估计任务结构能够恢复多少失败率变异，重复运行噪声上限刻画可预测变异的规模。
 
-1. 从真实 agent benchmark 中全量抽取任务结构元数据；
-2. 计算 ATDI（Agent Task Difficulty Index）和结构特征；
-3. 做 benchmark 难度分布、覆盖、聚类、冗余诊断；
-4. 在有真实逐任务结果的 benchmark 上，比较 ATDI 与其他 baselines；
-5. 做结构感知子集选择与 leaderboard fidelity 对比。
+[英文主页](README.md) · [新版架构图 PDF](assets/architecture.pdf) · [公开仓库](https://github.com/CyberGuardianAI/atdi-structural-difficulty)
 
-## 快速安装
+<p align="center"><img src="assets/architecture.png" alt="ATDI 难度归因架构" width="920"></p>
 
-```bash
-unzip atdi_full_benchmark_suite.zip
-cd atdi_full_benchmark_suite
-python -m venv .venv
-source .venv/bin/activate
-pip install -U pip wheel setuptools
-pip install -e .
-pip install -r requirements_real.txt
-```
+## 核心结果
 
-按需安装真实 benchmark 包：
+| 基准 | 组留出结构 R² | 噪声上限 |
+|---|---:|---:|
+| SWE-bench Verified | −0.041 | 0.989 |
+| AgentDojo | 0.461 | 0.935 |
+| Terminal-Bench 2.0 | −0.035 | 0.973 |
 
-```bash
-pip install datasets huggingface_hub
-pip install webarena-verified browsergym-webarena-verified
-pip install browsergym-workarena
-pip install browsergym-miniwob miniwob gymnasium
-pip install agentdojo
-pip install swebench
-```
+AgentDojo 去载荷后组留出结构 R² 为 0.047，Rasch 队列调整目标为 0.332。VisualWebArena 的 200 条配置对应 100 个官方任务、74 个模板。88 题人工抽检的二次加权 Cohen κ 为 0.682–0.904，B 在 10/88 题至少对一项弃权。
 
-## 一键跑全量结构数据
-
-```bash
-python experiments/01_prepare_full_datasets.py \
-  --datasets webarena_verified,workarena,agentdojo,swebench_verified,assistantbench,miniwob \
-  --out-dir data/full \
-  --extract-webarena-hard \
-  --continue-on-error
-```
-
-如果某些 package 自动找不到，显式传路径：
-
-```bash
-python experiments/01_prepare_full_datasets.py \
-  --datasets webarena_verified,workarena,agentdojo,swebench_verified,assistantbench,miniwob \
-  --out-dir data/full \
-  --webarena-json external/webarena-verified.json \
-  --workarena-path /path/to/browsergym/workarena \
-  --agentdojo-path /path/to/agentdojo/src/agentdojo \
-  --agentdojo-security-mode cross_product \
-  --extract-webarena-hard
-```
-
-## 覆盖度审计
-
-```bash
-python experiments/02_audit_full_coverage.py \
-  --data-dir data/full \
-  --datasets webarena_verified,workarena,agentdojo,swebench_verified,assistantbench,miniwob \
-  --out-dir results/full_audit
-```
-
-输出：
-
-```text
-results/full_audit/coverage_audit.csv
-results/full_audit/data_manifest.json
-```
-
-## 跑 RQ3/RQ5：全量任务结构诊断
-
-```bash
-python experiments/03_run_tasks_only_diagnostics.py \
-  --data-dir data/full \
-  --datasets webarena_verified,workarena,agentdojo,swebench_verified,assistantbench,miniwob \
-  --out-dir results/full_tasks_only \
-  --figures-dir figures/full_tasks_only
-```
-
-输出：
-
-```text
-results/full_tasks_only/features.csv
-results/full_tasks_only/coverage.csv
-results/full_tasks_only/feature_profile.csv
-results/full_tasks_only/clusters_redundancy.csv
-figures/full_tasks_only/difficulty_distribution.png
-figures/full_tasks_only/atdi_boxplot.png
-```
-
-## 接入 SWE-bench 多模型公开结果
-
-```bash
-mkdir -p external
-git clone https://github.com/SWE-bench/experiments external/swebench-experiments
-
-python - <<'PY'
-import pandas as pd
-x = pd.read_csv('data/full/swebench_verified/raw_tasks.csv')
-pd.DataFrame({'instance_id': x['task_id'].str.replace('^swebench::', '', regex=True)}).to_csv('data/full/swebench_verified/instances.csv', index=False)
-PY
-
-python experiments/04_convert_swebench_results.py \
-  --instances-csv data/full/swebench_verified/instances.csv \
-  --instance-col instance_id \
-  --results-dir external/swebench-experiments/experiments/evaluation/verified \
-  --out data/full/swebench_verified/raw_results.csv \
-  --prefix swebench::
-```
-
-## 跑 RQ1/RQ2：失败率预测 baseline 对比
-
-```bash
-python experiments/06_run_outcome_baselines.py \
-  --data-dir data/full \
-  --datasets swebench_verified \
-  --out-dir results/swebench_outcome_baselines \
-  --figures-dir figures/swebench_outcome_baselines
-```
-
-比较方法包括：
-
-```text
-length_only
-tool_count_only
-step_count_only
-metadata_only
-text_tfidf
-unweighted_atdi
-structural_features_no_safety
-structural_features_full
-full_atdi
-```
-
-## 跑 RQ4：子集选择 baseline 对比
-
-```bash
-python experiments/07_run_subset_baselines.py \
-  --data-dir data/full \
-  --datasets swebench_verified \
-  --subset-sizes 16,32,64,128,256 \
-  --random-repeats 500 \
-  --out-dir results/swebench_subset_baselines \
-  --figures-dir figures/swebench_subset_baselines
-```
-
-比较方法包括：
-
-```text
-random
-benchmark_balanced_random
-difficulty_stratified_random
-passrate_median
-mid_range_30_70
-structure_kcenter
-hybrid_structure_difficulty
-official_subset（可选，例如 WebArena-Verified Hard）
-```
-
-## 一键跑 pipeline
-
-当你已经准备好 `raw_results.csv`，例如 SWE-bench Verified：
-
-```bash
-python experiments/08_run_full_pipeline.py \
-  --datasets webarena_verified,workarena,agentdojo,swebench_verified,assistantbench,miniwob \
-  --data-dir data/full \
-  --outcome-datasets swebench_verified \
-  --subset-sizes 16,32,64,128,256 \
-  --random-repeats 500 \
-  --skip-extract
-```
-
-去掉 `--skip-extract` 就会从头抽取数据。
-
-## 先跑 smoke test
-
-```bash
-python experiments/00_smoke_test.py
-```
-
-这个命令不需要任何真实 benchmark，用于确认安装和代码接口没有问题。
-
-## v2 更新：10+ 对比方法
-
-本版本新增：
-
-```text
-experiments/09_run_10plus_comparison_baselines.py
-scripts/run_final_full_experiment.sh
-docs/FINAL_FULL_RUNBOOK_CN.md
-```
-
-`09_run_10plus_comparison_baselines.py` 会在有真实 `raw_results.csv` 的数据集上运行 10+ prediction baselines 和 10+ subset-selection baselines。
+- [核心源码](src/atdi/) · [CPU 复跑与图表脚本](experiments/)
+- [基准任务和公开运行结果](data/full/) · [canonical 数据](data/canonical_v3/)
+- [主表与区间](results/dtdi_reviewer_20261201/headline_bootstrap_intervals.csv) · [人工一致性汇总](results/dtdi_human_camera_ready_20261204/agreement.csv)
+- [安装和复现命令](README.md#reproduction) · [数据来源与许可证](LICENSES.md)

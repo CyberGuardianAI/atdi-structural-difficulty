@@ -1,0 +1,4 @@
+scope,external_proxy,n,spearman,p_value,interpretation
+visualwebarena,overall_difficulty,100,0.3893482510622229,6.23558687352471e-05,ordinal human-rated difficulty proxy
+visualwebarena,visual_difficulty,100,0.3867184659720363,7.057288805686234e-05,ordinal human-rated difficulty proxy
+visualwebarena,reasoning_difficulty,100,0.20080464956340707,0.045149995600589604,ordinal human-rated difficulty proxy

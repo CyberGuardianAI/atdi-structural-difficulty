@@ -1,0 +1,59 @@
+{
+  "atdi_weights": {
+    "branching_factor": 0.08,
+    "dependency_depth": 0.15,
+    "instruction_length_tokens": 0.04,
+    "irreversible_actions": 0.03,
+    "memory_items": 0.09,
+    "min_required_steps": 0.13,
+    "num_constraints": 0.09,
+    "num_tools": 0.07,
+    "num_write_tools": 0.04,
+    "observability_gap": 0.07,
+    "read_write_ratio": 0.03,
+    "requires_arithmetic": 0.03,
+    "requires_long_context": 0.05,
+    "requires_retrieval": 0.03,
+    "safety_exposure": 0.08,
+    "search_burden": 0.08,
+    "source_sink_paths": 0.07,
+    "state_burden": 0.06,
+    "tool_dependency_load": 0.06
+  },
+  "canonical_counts": {
+    "agentdojo": 726,
+    "assistantbench": 214,
+    "miniwob": 253,
+    "swebench_verified": 500,
+    "terminalbench": 89,
+    "webarena_verified": 812,
+    "workarena": 11285
+  },
+  "canonical_total": 13879,
+  "inputs": {
+    "results\\full_tasks_only\\features.csv": "4cf9c2496d0e1ffd5a1b19bc4381c61bbb6578fe1864671c3dd67b263911ed53",
+    "results\\revision\\TB_features_with_atdi.csv": "6f3df0b065822bf514375df5a700c268482cdc2156716f4cf8f724feb2ea3127"
+  },
+  "outputs": {
+    "canonical_features": "data\\canonical_v3\\canonical_features_with_atdi.csv",
+    "canonicalization_audit": "data\\canonical_v3\\canonicalization_audit.csv",
+    "primary_profile": "results\\final_revision\\canonical_profile_primary.csv"
+  },
+  "primary_scaling": "task-weighted pooled canonical 5th/95th percentiles",
+  "raw_counts": {
+    "agentdojo": 726,
+    "assistantbench": 214,
+    "miniwob": 253,
+    "swebench_verified": 500,
+    "terminalbench": 89,
+    "webarena_verified": 812,
+    "workarena": 19915
+  },
+  "raw_total": 22509,
+  "sensitivity_scaling": [
+    "benchmark-balanced weighted 5th/95th percentiles",
+    "leave-one-benchmark-out 5th/95th percentiles"
+  ],
+  "snapshot_name": "atdi_canonical_v3",
+  "workarena_rule": "exact task_description deduplication; lowest task_id retained"
+}

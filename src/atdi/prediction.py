@@ -14,6 +14,7 @@ from sklearn.preprocessing import StandardScaler, OneHotEncoder
 from sklearn.compose import ColumnTransformer
 
 from .difficulty import add_unweighted_atdi
+from .evaluation import exact_top_fraction_labels
 from .features import NUMERIC_FEATURES, feature_matrix
 
 
@@ -80,8 +81,8 @@ def outcome_prediction_baselines(features: pd.DataFrame, results: pd.DataFrame, 
     df = features.merge(task_out, on="task_id", how="inner")
     if df.empty:
         raise ValueError("No overlap between features and results by task_id")
-    hard_threshold = df["failure_rate"].quantile(0.75)
-    df["hard_label"] = (df["failure_rate"] >= hard_threshold).astype(int)
+    hard, _ = exact_top_fraction_labels(df["failure_rate"], df["task_id"])
+    df["hard_label"] = hard
 
     rows = []
     y = df["failure_rate"].to_numpy(dtype=float)

@@ -1,0 +1,12 @@
+{
+  "source": "https://github.com/web-arena-x/visualwebarena/tree/89f5af29305c3d1e9f97ce4421462060a70c9a03/config_files/vwa",
+  "validation_rows": 200,
+  "official_tasks": 100,
+  "templates": 74,
+  "official_intent_exact_matches": 200,
+  "unique_goal_bodies": 98,
+  "image_tasks": 33,
+  "shared_image_references": 0,
+  "paired_variants": 100,
+  "repeated_experiments": 0
+}

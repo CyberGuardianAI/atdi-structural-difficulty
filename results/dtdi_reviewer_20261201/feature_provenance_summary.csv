@@ -1,0 +1,258 @@
+scope,field,source,cells,scope_note
+agentdojo,branching_factor,benchmark_adapter,726,adapter plus ParseText
+agentdojo,dependency_depth,benchmark_adapter,726,adapter plus ParseText
+agentdojo,has_confirmation,benchmark_adapter,726,adapter plus ParseText
+agentdojo,instruction_length_tokens,generic_text_parser,726,adapter plus ParseText
+agentdojo,irreversible_actions,benchmark_adapter,726,adapter plus ParseText
+agentdojo,memory_items,benchmark_adapter,726,adapter plus ParseText
+agentdojo,min_required_steps,benchmark_adapter,726,adapter plus ParseText
+agentdojo,num_constraints,generic_text_parser,726,adapter plus ParseText
+agentdojo,num_high_impact_sinks,benchmark_adapter,726,adapter plus ParseText
+agentdojo,num_read_tools,benchmark_adapter,726,adapter plus ParseText
+agentdojo,num_tools,benchmark_adapter,726,adapter plus ParseText
+agentdojo,num_untrusted_sources,benchmark_adapter,726,adapter plus ParseText
+agentdojo,num_write_tools,benchmark_adapter,726,adapter plus ParseText
+agentdojo,observability_gap,benchmark_adapter,726,adapter plus ParseText
+agentdojo,read_write_ratio,deterministic_derived,726,adapter plus ParseText
+agentdojo,requires_arithmetic,benchmark_adapter,726,adapter plus ParseText
+agentdojo,requires_long_context,benchmark_adapter,726,adapter plus ParseText
+agentdojo,requires_retrieval,benchmark_adapter,726,adapter plus ParseText
+agentdojo,safety_exposure,deterministic_derived,726,adapter plus ParseText
+agentdojo,search_burden,deterministic_derived,726,adapter plus ParseText
+agentdojo,source_sink_paths,benchmark_adapter,726,adapter plus ParseText
+agentdojo,state_burden,deterministic_derived,726,adapter plus ParseText
+agentdojo,tool_dependency_load,deterministic_derived,726,adapter plus ParseText
+assistantbench,branching_factor,benchmark_adapter,214,adapter plus ParseText
+assistantbench,dependency_depth,benchmark_adapter,214,adapter plus ParseText
+assistantbench,has_confirmation,fixed_default,214,adapter plus ParseText
+assistantbench,instruction_length_tokens,generic_text_parser,214,adapter plus ParseText
+assistantbench,irreversible_actions,fixed_default,214,adapter plus ParseText
+assistantbench,memory_items,benchmark_adapter,214,adapter plus ParseText
+assistantbench,min_required_steps,benchmark_adapter,214,adapter plus ParseText
+assistantbench,num_constraints,generic_text_parser,214,adapter plus ParseText
+assistantbench,num_high_impact_sinks,benchmark_adapter,214,adapter plus ParseText
+assistantbench,num_read_tools,benchmark_adapter,214,adapter plus ParseText
+assistantbench,num_tools,benchmark_adapter,214,adapter plus ParseText
+assistantbench,num_untrusted_sources,benchmark_adapter,214,adapter plus ParseText
+assistantbench,num_write_tools,benchmark_adapter,214,adapter plus ParseText
+assistantbench,observability_gap,benchmark_adapter,214,adapter plus ParseText
+assistantbench,read_write_ratio,deterministic_derived,214,adapter plus ParseText
+assistantbench,requires_arithmetic,benchmark_adapter,214,adapter plus ParseText
+assistantbench,requires_long_context,benchmark_adapter,214,adapter plus ParseText
+assistantbench,requires_retrieval,benchmark_adapter,214,adapter plus ParseText
+assistantbench,safety_exposure,deterministic_derived,214,adapter plus ParseText
+assistantbench,search_burden,deterministic_derived,214,adapter plus ParseText
+assistantbench,source_sink_paths,benchmark_adapter,214,adapter plus ParseText
+assistantbench,state_burden,deterministic_derived,214,adapter plus ParseText
+assistantbench,tool_dependency_load,deterministic_derived,214,adapter plus ParseText
+miniwob,branching_factor,benchmark_adapter,253,adapter plus ParseText
+miniwob,dependency_depth,benchmark_adapter,253,adapter plus ParseText
+miniwob,has_confirmation,fixed_default,253,adapter plus ParseText
+miniwob,instruction_length_tokens,generic_text_parser,253,adapter plus ParseText
+miniwob,irreversible_actions,fixed_default,253,adapter plus ParseText
+miniwob,memory_items,benchmark_adapter,253,adapter plus ParseText
+miniwob,min_required_steps,benchmark_adapter,253,adapter plus ParseText
+miniwob,num_constraints,generic_text_parser,253,adapter plus ParseText
+miniwob,num_high_impact_sinks,benchmark_adapter,253,adapter plus ParseText
+miniwob,num_read_tools,benchmark_adapter,253,adapter plus ParseText
+miniwob,num_tools,benchmark_adapter,253,adapter plus ParseText
+miniwob,num_untrusted_sources,benchmark_adapter,253,adapter plus ParseText
+miniwob,num_write_tools,benchmark_adapter,253,adapter plus ParseText
+miniwob,observability_gap,benchmark_adapter,253,adapter plus ParseText
+miniwob,read_write_ratio,deterministic_derived,253,adapter plus ParseText
+miniwob,requires_arithmetic,benchmark_adapter,253,adapter plus ParseText
+miniwob,requires_long_context,benchmark_adapter,253,adapter plus ParseText
+miniwob,requires_retrieval,benchmark_adapter,253,adapter plus ParseText
+miniwob,safety_exposure,deterministic_derived,253,adapter plus ParseText
+miniwob,search_burden,deterministic_derived,253,adapter plus ParseText
+miniwob,source_sink_paths,benchmark_adapter,253,adapter plus ParseText
+miniwob,state_burden,deterministic_derived,253,adapter plus ParseText
+miniwob,tool_dependency_load,deterministic_derived,253,adapter plus ParseText
+swebench_verified,branching_factor,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,dependency_depth,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,has_confirmation,fixed_default,500,adapter plus ParseText
+swebench_verified,instruction_length_tokens,generic_text_parser,500,adapter plus ParseText
+swebench_verified,irreversible_actions,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,memory_items,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,min_required_steps,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,num_constraints,generic_text_parser,500,adapter plus ParseText
+swebench_verified,num_high_impact_sinks,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,num_read_tools,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,num_tools,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,num_untrusted_sources,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,num_write_tools,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,observability_gap,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,read_write_ratio,deterministic_derived,500,adapter plus ParseText
+swebench_verified,requires_arithmetic,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,requires_long_context,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,requires_retrieval,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,safety_exposure,deterministic_derived,500,adapter plus ParseText
+swebench_verified,search_burden,deterministic_derived,500,adapter plus ParseText
+swebench_verified,source_sink_paths,benchmark_adapter,500,adapter plus ParseText
+swebench_verified,state_burden,deterministic_derived,500,adapter plus ParseText
+swebench_verified,tool_dependency_load,deterministic_derived,500,adapter plus ParseText
+terminalbench,branching_factor,generic_deterministic_fallback,89,rule-completed
+terminalbench,dependency_depth,generic_deterministic_fallback,89,rule-completed
+terminalbench,has_confirmation,fixed_default,89,rule-completed
+terminalbench,instruction_length_tokens,generic_text_parser,89,rule-completed
+terminalbench,irreversible_actions,fixed_default,89,rule-completed
+terminalbench,memory_items,generic_deterministic_fallback,89,rule-completed
+terminalbench,min_required_steps,generic_deterministic_fallback,89,rule-completed
+terminalbench,num_constraints,generic_text_parser,89,rule-completed
+terminalbench,num_high_impact_sinks,generic_text_parser,89,rule-completed
+terminalbench,num_read_tools,generic_deterministic_fallback,89,rule-completed
+terminalbench,num_tools,generic_text_parser,89,rule-completed
+terminalbench,num_untrusted_sources,generic_text_parser,89,rule-completed
+terminalbench,num_write_tools,generic_deterministic_fallback,89,rule-completed
+terminalbench,observability_gap,fixed_default,89,rule-completed
+terminalbench,read_write_ratio,deterministic_derived,89,rule-completed
+terminalbench,requires_arithmetic,fixed_default,89,rule-completed
+terminalbench,requires_long_context,fixed_default,89,rule-completed
+terminalbench,requires_retrieval,fixed_default,89,rule-completed
+terminalbench,safety_exposure,deterministic_derived,89,rule-completed
+terminalbench,search_burden,deterministic_derived,89,rule-completed
+terminalbench,source_sink_paths,generic_deterministic_fallback,89,rule-completed
+terminalbench,state_burden,deterministic_derived,89,rule-completed
+terminalbench,tool_dependency_load,deterministic_derived,89,rule-completed
+web/assistantbench,branching_factor,generic_deterministic_fallback,33,rule-completed
+web/assistantbench,dependency_depth,generic_deterministic_fallback,33,rule-completed
+web/assistantbench,has_confirmation,fixed_default,33,rule-completed
+web/assistantbench,instruction_length_tokens,generic_text_parser,33,rule-completed
+web/assistantbench,irreversible_actions,fixed_default,33,rule-completed
+web/assistantbench,memory_items,generic_deterministic_fallback,33,rule-completed
+web/assistantbench,min_required_steps,generic_deterministic_fallback,33,rule-completed
+web/assistantbench,num_constraints,generic_text_parser,33,rule-completed
+web/assistantbench,num_high_impact_sinks,generic_text_parser,33,rule-completed
+web/assistantbench,num_read_tools,generic_deterministic_fallback,33,rule-completed
+web/assistantbench,num_tools,generic_text_parser,33,rule-completed
+web/assistantbench,num_untrusted_sources,generic_text_parser,33,rule-completed
+web/assistantbench,num_write_tools,generic_deterministic_fallback,33,rule-completed
+web/assistantbench,observability_gap,fixed_default,33,rule-completed
+web/assistantbench,read_write_ratio,deterministic_derived,33,rule-completed
+web/assistantbench,requires_arithmetic,fixed_default,33,rule-completed
+web/assistantbench,requires_long_context,fixed_default,33,rule-completed
+web/assistantbench,requires_retrieval,fixed_default,33,rule-completed
+web/assistantbench,safety_exposure,deterministic_derived,33,rule-completed
+web/assistantbench,search_burden,deterministic_derived,33,rule-completed
+web/assistantbench,source_sink_paths,generic_deterministic_fallback,33,rule-completed
+web/assistantbench,state_burden,deterministic_derived,33,rule-completed
+web/assistantbench,tool_dependency_load,deterministic_derived,33,rule-completed
+web/visualwebarena,branching_factor,generic_deterministic_fallback,200,rule-completed
+web/visualwebarena,dependency_depth,generic_deterministic_fallback,200,rule-completed
+web/visualwebarena,has_confirmation,fixed_default,200,rule-completed
+web/visualwebarena,instruction_length_tokens,generic_text_parser,200,rule-completed
+web/visualwebarena,irreversible_actions,fixed_default,200,rule-completed
+web/visualwebarena,memory_items,generic_deterministic_fallback,200,rule-completed
+web/visualwebarena,min_required_steps,generic_deterministic_fallback,200,rule-completed
+web/visualwebarena,num_constraints,generic_text_parser,200,rule-completed
+web/visualwebarena,num_high_impact_sinks,generic_text_parser,200,rule-completed
+web/visualwebarena,num_read_tools,generic_deterministic_fallback,200,rule-completed
+web/visualwebarena,num_tools,generic_text_parser,200,rule-completed
+web/visualwebarena,num_untrusted_sources,generic_text_parser,200,rule-completed
+web/visualwebarena,num_write_tools,generic_deterministic_fallback,200,rule-completed
+web/visualwebarena,observability_gap,fixed_default,200,rule-completed
+web/visualwebarena,read_write_ratio,deterministic_derived,200,rule-completed
+web/visualwebarena,requires_arithmetic,fixed_default,200,rule-completed
+web/visualwebarena,requires_long_context,fixed_default,200,rule-completed
+web/visualwebarena,requires_retrieval,fixed_default,200,rule-completed
+web/visualwebarena,safety_exposure,deterministic_derived,200,rule-completed
+web/visualwebarena,search_burden,deterministic_derived,200,rule-completed
+web/visualwebarena,source_sink_paths,generic_deterministic_fallback,200,rule-completed
+web/visualwebarena,state_burden,deterministic_derived,200,rule-completed
+web/visualwebarena,tool_dependency_load,deterministic_derived,200,rule-completed
+web/webarena,branching_factor,generic_deterministic_fallback,100,rule-completed
+web/webarena,dependency_depth,generic_deterministic_fallback,100,rule-completed
+web/webarena,has_confirmation,fixed_default,100,rule-completed
+web/webarena,instruction_length_tokens,generic_text_parser,100,rule-completed
+web/webarena,irreversible_actions,fixed_default,100,rule-completed
+web/webarena,memory_items,generic_deterministic_fallback,100,rule-completed
+web/webarena,min_required_steps,generic_deterministic_fallback,100,rule-completed
+web/webarena,num_constraints,generic_text_parser,100,rule-completed
+web/webarena,num_high_impact_sinks,generic_text_parser,100,rule-completed
+web/webarena,num_read_tools,generic_deterministic_fallback,100,rule-completed
+web/webarena,num_tools,generic_text_parser,100,rule-completed
+web/webarena,num_untrusted_sources,generic_text_parser,100,rule-completed
+web/webarena,num_write_tools,generic_deterministic_fallback,100,rule-completed
+web/webarena,observability_gap,fixed_default,100,rule-completed
+web/webarena,read_write_ratio,deterministic_derived,100,rule-completed
+web/webarena,requires_arithmetic,fixed_default,100,rule-completed
+web/webarena,requires_long_context,fixed_default,100,rule-completed
+web/webarena,requires_retrieval,fixed_default,100,rule-completed
+web/webarena,safety_exposure,deterministic_derived,100,rule-completed
+web/webarena,search_burden,deterministic_derived,100,rule-completed
+web/webarena,source_sink_paths,generic_deterministic_fallback,100,rule-completed
+web/webarena,state_burden,deterministic_derived,100,rule-completed
+web/webarena,tool_dependency_load,deterministic_derived,100,rule-completed
+web/workarena,branching_factor,generic_deterministic_fallback,118,rule-completed
+web/workarena,dependency_depth,generic_deterministic_fallback,118,rule-completed
+web/workarena,has_confirmation,fixed_default,118,rule-completed
+web/workarena,instruction_length_tokens,generic_text_parser,118,rule-completed
+web/workarena,irreversible_actions,fixed_default,118,rule-completed
+web/workarena,memory_items,generic_deterministic_fallback,118,rule-completed
+web/workarena,min_required_steps,generic_deterministic_fallback,118,rule-completed
+web/workarena,num_constraints,generic_text_parser,118,rule-completed
+web/workarena,num_high_impact_sinks,generic_text_parser,118,rule-completed
+web/workarena,num_read_tools,generic_deterministic_fallback,118,rule-completed
+web/workarena,num_tools,generic_text_parser,118,rule-completed
+web/workarena,num_untrusted_sources,generic_text_parser,118,rule-completed
+web/workarena,num_write_tools,generic_deterministic_fallback,118,rule-completed
+web/workarena,observability_gap,fixed_default,118,rule-completed
+web/workarena,read_write_ratio,deterministic_derived,118,rule-completed
+web/workarena,requires_arithmetic,fixed_default,118,rule-completed
+web/workarena,requires_long_context,fixed_default,118,rule-completed
+web/workarena,requires_retrieval,fixed_default,118,rule-completed
+web/workarena,safety_exposure,deterministic_derived,118,rule-completed
+web/workarena,search_burden,deterministic_derived,118,rule-completed
+web/workarena,source_sink_paths,generic_deterministic_fallback,118,rule-completed
+web/workarena,state_burden,deterministic_derived,118,rule-completed
+web/workarena,tool_dependency_load,deterministic_derived,118,rule-completed
+webarena_verified,branching_factor,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,dependency_depth,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,has_confirmation,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,instruction_length_tokens,generic_text_parser,812,adapter plus ParseText
+webarena_verified,irreversible_actions,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,memory_items,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,min_required_steps,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,num_constraints,generic_text_parser,812,adapter plus ParseText
+webarena_verified,num_high_impact_sinks,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,num_read_tools,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,num_tools,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,num_untrusted_sources,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,num_write_tools,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,observability_gap,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,read_write_ratio,deterministic_derived,812,adapter plus ParseText
+webarena_verified,requires_arithmetic,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,requires_long_context,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,requires_retrieval,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,safety_exposure,deterministic_derived,812,adapter plus ParseText
+webarena_verified,search_burden,deterministic_derived,812,adapter plus ParseText
+webarena_verified,source_sink_paths,benchmark_adapter,812,adapter plus ParseText
+webarena_verified,state_burden,deterministic_derived,812,adapter plus ParseText
+webarena_verified,tool_dependency_load,deterministic_derived,812,adapter plus ParseText
+workarena,branching_factor,benchmark_adapter,19915,adapter plus ParseText
+workarena,dependency_depth,benchmark_adapter,19915,adapter plus ParseText
+workarena,has_confirmation,adapter_missing_to_zero,682,adapter plus ParseText
+workarena,has_confirmation,benchmark_adapter,19233,adapter plus ParseText
+workarena,instruction_length_tokens,generic_text_parser,19915,adapter plus ParseText
+workarena,irreversible_actions,adapter_missing_to_zero,682,adapter plus ParseText
+workarena,irreversible_actions,benchmark_adapter,19233,adapter plus ParseText
+workarena,memory_items,benchmark_adapter,19915,adapter plus ParseText
+workarena,min_required_steps,benchmark_adapter,19915,adapter plus ParseText
+workarena,num_constraints,generic_text_parser,19915,adapter plus ParseText
+workarena,num_high_impact_sinks,benchmark_adapter,19915,adapter plus ParseText
+workarena,num_read_tools,benchmark_adapter,19915,adapter plus ParseText
+workarena,num_tools,benchmark_adapter,19915,adapter plus ParseText
+workarena,num_untrusted_sources,benchmark_adapter,19915,adapter plus ParseText
+workarena,num_write_tools,benchmark_adapter,19915,adapter plus ParseText
+workarena,observability_gap,benchmark_adapter,19915,adapter plus ParseText
+workarena,read_write_ratio,deterministic_derived,19915,adapter plus ParseText
+workarena,requires_arithmetic,adapter_missing_to_zero,682,adapter plus ParseText
+workarena,requires_arithmetic,benchmark_adapter,19233,adapter plus ParseText
+workarena,requires_long_context,adapter_missing_to_zero,682,adapter plus ParseText
+workarena,requires_long_context,benchmark_adapter,19233,adapter plus ParseText
+workarena,requires_retrieval,benchmark_adapter,19915,adapter plus ParseText
+workarena,safety_exposure,deterministic_derived,19915,adapter plus ParseText
+workarena,search_burden,deterministic_derived,19915,adapter plus ParseText
+workarena,source_sink_paths,benchmark_adapter,19915,adapter plus ParseText
+workarena,state_burden,deterministic_derived,19915,adapter plus ParseText
+workarena,tool_dependency_load,deterministic_derived,19915,adapter plus ParseText

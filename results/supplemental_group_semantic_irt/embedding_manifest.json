@@ -1,0 +1,13 @@
+{
+  "cache_entries": 1698,
+  "embedding_dimension": 768,
+  "input_prefix": "passage: ",
+  "max_l2_norm": 1.0000001192092896,
+  "min_l2_norm": 0.9999998807907104,
+  "model_name": "intfloat/e5-base-v2",
+  "model_revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+  "n_requested_texts": 3847,
+  "n_unique_texts": 1698,
+  "normalized_embeddings": true,
+  "pooling": "SentenceTransformer model-defined pooling"
+}

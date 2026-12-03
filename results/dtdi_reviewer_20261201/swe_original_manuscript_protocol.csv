@@ -1,0 +1,2 @@
+base_scope,modality,r2_group_heldout,r2_random_task,rmse_group_heldout,rmse_random_task,spearman_group_heldout,spearman_random_task,r2_group_minus_random,rmse_group_minus_random,spearman_group_minus_random
+swebench,structural,0.0954757032698918,0.118323579861676,0.3013101021762183,0.2974802838420057,0.331483967862261,0.359532707649172,-0.0228478765917841,0.0038298183342125,-0.028048739786911

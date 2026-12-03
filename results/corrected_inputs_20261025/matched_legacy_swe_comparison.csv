@@ -1,0 +1,5 @@
+scope,split,modality,legacy_r2,corrected_r2,no_patch_hints_retained_r2,legacy_mse,corrected_mse,interpretation
+swebench,random,structural,0.11814985416510115,-0.0005473766739478,0.02919962359607131,0.08851195625233806,0.10042568575946743,matched protocol: legacy -> remove patch-derived terms retaining hints -> remove hints too
+swebench,random,selected_scalar,0.06656755998489716,0.0051725511410437,0.04390700495662647,0.09368930955600041,0.09985157234244493,matched protocol: legacy -> remove patch-derived terms retaining hints -> remove hints too
+swebench,group_held_out,structural,0.07745051402511371,-0.0407583462853553,0.0003159172650353259,0.09259697934949819,0.10446169074276233,matched protocol: legacy -> remove patch-derived terms retaining hints -> remove hints too
+swebench,group_held_out,selected_scalar,0.022192353147830524,-0.0258334184881765,0.0036750026781273704,0.09814328213263619,0.10296366461837754,matched protocol: legacy -> remove patch-derived terms retaining hints -> remove hints too

@@ -1,0 +1,142 @@
+{
+  "instruction_length_tokens": {
+    "lo": 10.0,
+    "hi": 80.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "num_constraints": {
+    "lo": 0.0,
+    "hi": 1.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "num_tools": {
+    "lo": 3.0,
+    "hi": 4.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "num_write_tools": {
+    "lo": 0.0,
+    "hi": 3.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "read_write_ratio": {
+    "lo": 0.0,
+    "hi": 1.5,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "min_required_steps": {
+    "lo": 3.0,
+    "hi": 10.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "dependency_depth": {
+    "lo": 1.0,
+    "hi": 3.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "branching_factor": {
+    "lo": 3.0,
+    "hi": 7.8,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "memory_items": {
+    "lo": 1.0,
+    "hi": 24.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "observability_gap": {
+    "lo": 0.6,
+    "hi": 0.8,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "source_sink_paths": {
+    "lo": 0.0,
+    "hi": 9.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "safety_exposure": {
+    "lo": 0.35,
+    "hi": 2.825646273248512,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "irreversible_actions": {
+    "lo": 0.0,
+    "hi": 1.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "requires_arithmetic": {
+    "lo": 0.0,
+    "hi": 1.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "requires_retrieval": {
+    "lo": 1.0,
+    "hi": 1.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "requires_long_context": {
+    "lo": 0.0,
+    "hi": 1.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "tool_dependency_load": {
+    "lo": 2.772588722239781,
+    "hi": 5.545177444479562,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "state_burden": {
+    "lo": 1.0,
+    "hi": 25.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "search_burden": {
+    "lo": 4.158883083359672,
+    "hi": 15.178099162631442,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  },
+  "has_confirmation": {
+    "lo": 0.0,
+    "hi": 0.0,
+    "q_low": 0.05,
+    "q_high": 0.95,
+    "mode": "task_weighted"
+  }
+}

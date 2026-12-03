@@ -1,0 +1,8 @@
+benchmark,raw_rows,canonical_rows,dedup_ratio,rule
+swebench_verified,500,500,1.0,official_task_or_package_registry_entry
+agentdojo,726,726,1.0,official_task_or_package_registry_entry
+workarena,19915,11285,0.5666582977655034,exact_task_description_dedup
+terminalbench,89,89,1.0,official_task_or_package_registry_entry
+assistantbench,214,214,1.0,official_task_or_package_registry_entry
+webarena_verified,812,812,1.0,official_task_or_package_registry_entry
+miniwob,253,253,1.0,official_task_or_package_registry_entry
