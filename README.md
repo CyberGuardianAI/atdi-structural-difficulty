@@ -16,13 +16,13 @@
   <a href="LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/Code%20license-MIT-green?style=flat-square"></a>
 </p>
 
-<p align="center"><a href="README_CN.md">中文说明</a> · <a href="assets/architecture.pdf">Architecture PDF</a> · <a href="#reproduction">Reproduction</a></p>
+<p align="center"><a href="assets/technical_supplement.pdf">Technical Supplement PDF</a> · <a href="README_CN.md">中文说明</a> · <a href="assets/architecture.pdf">Architecture PDF</a> · <a href="#reproduction">Reproduction</a></p>
 
 ## Abstract
 
 How much of an LLM agent's task-level failure variation can we recover from the task specification before execution? We formulate this question as the **Difficulty Attribution Problem**. The **Agent Task Difficulty Index (ATDI)** maps canonical tasks to a fixed 23-field representation. Nested cross-validation measures recoverability within each representation, learner family, and run cohort. Repeat-run noise ceilings characterize the variation available for prediction.
 
-Across **13,879 canonical tasks** in seven benchmark snapshots and **102,109 observed task–run outcomes**, group-held-out structural R? is **0.461** on AgentDojo, **−0.041** on SWE-bench Verified, and **−0.035** on Terminal-Bench 2.0. AgentDojo's structural R? falls to **0.047** after payload removal. Its cohort-adjusted Rasch target yields **0.332** under group holdout. An 88-task extraction audit measures agreement, and matched subset comparisons measure leaderboard fidelity.
+Across **13,879 canonical tasks** in seven benchmark snapshots and **102,109 observed task–run outcomes** (including validation-only VisualWebArena), group-held-out structural R² is **0.461** on AgentDojo, **−0.041** on SWE-bench Verified, and **−0.035** on Terminal-Bench 2.0. AgentDojo's structural R² falls to **0.047** after payload removal. Its cohort-adjusted Rasch target yields **0.332** under group holdout. An 88-task extraction audit measures agreement, and matched subset comparisons measure leaderboard fidelity.
 
 **Index terms** · LLM agents, benchmark auditing, task structure, difficulty attribution, reproducibility
 
@@ -39,11 +39,11 @@ Across **13,879 canonical tasks** in seven benchmark snapshots and **102,109 obs
 1. **Canonicalize each benchmark.** Resolve raw configurations to the task identities used for analysis. Track field provenance through benchmark adapters, shared parsing rules, and derived features.
 2. **Profile static task structure.** Measure six feature groups covering instructions, tool use, dependencies, memory and search, observability, and safety exposure. Robust scaling and fixed weights produce ATDI scores and four reporting strata.
 3. **Measure recoverability.** Fit structural, text, and combined models in nested cross-validation. Hold out repositories, base user tasks within suites, or task categories for the three primary comparisons. Use repeat-run variation to estimate the noise ceiling.
-4. **Audit measurement sensitivity.** Re-extract task-side inputs, compare AgentDojo construction and run cohorts, fit Rasch difficulty targets, resolve VisualWebArena task identities, and score independent field reviews and matched subset selections.
+4. **Audit measurement sensitivity.** Audit task-side input provenance, compare AgentDojo construction and run cohorts, fit Rasch difficulty targets, resolve VisualWebArena task identities, and score independent field reviews and matched subset selections.
 
 ## Camera-ready results
 
-| Scope | Tasks or records | Observed outcomes | Primary split | Structural R? | Noise ceiling |
+| Scope | Tasks or records | Observed outcomes | Primary split | Structural R² | Noise ceiling |
 |---|---:|---:|---|---:|---:|
 | SWE-bench Verified | 500 | 67,000 | Repository-held-out | −0.041 | 0.989 |
 | AgentDojo | 726 | 27,578 | Suite × base user task held out | 0.461 | 0.935 |
@@ -55,17 +55,17 @@ Across **13,879 canonical tasks** in seven benchmark snapshots and **102,109 obs
   <a href="assets/fig_boundary_camera_ready.pdf"><img src="assets/headline.png" alt="Recoverability, noise ceilings, and directional associations" width="430"></a>
 </p>
 
-- **Web validation.** The four small web slices are exploratory. VisualWebArena's 200 configuration records map to 100 official tasks and 74 templates. [Identity audit and sensitivity](results/dtdi_reviewer_20261201/vwa_sensitivity.csv)
+- **Web validation.** The four web slices serve as sparse validation slices. VisualWebArena's 200 configuration records map to 100 official tasks and 74 templates. [Identity audit and sensitivity](results/dtdi_reviewer_20261201/vwa_sensitivity.csv)
 - **Construction and cohort.** AgentDojo's grouped analysis compares payload-stripped features, utility and security subsets, overlapping run cohorts, and Rasch targets. [Nested metrics](results/dtdi_reviewer_20261201/nested_metrics.csv) · [Run cohorts](results/dtdi_reviewer_20261201/agentdojo_cohorts.json)
-- **Extraction audit.** For 88 sampled tasks, quadratic-weighted Cohen's ? ranges from **0.682 to 0.904** across four fields. Reviewer B abstains on at least one field in **10/88 tasks (11.4%)**. [Agreement by field and benchmark](results/dtdi_human_camera_ready_20261204/agreement.csv) · [Abstention counts](results/dtdi_human_camera_ready_20261204/abstention_by_field.csv)
+- **Extraction audit.** For 88 sampled tasks, quadratic-weighted Cohen's κ ranges from **0.682 to 0.904** across four fields. Reviewer B abstains on at least one field in **10/88 tasks (11.4%)**. [Agreement by field and benchmark](results/dtdi_human_camera_ready_20261204/agreement.csv) · [Abstention counts](results/dtdi_human_camera_ready_20261204/abstention_by_field.csv)
 - **Subset fidelity.** The matched-seed comparisons place ATDI stratification and uniform random selection on the same task and outcome panels. [Subset results](results/dtdi_reviewer_20261201/P0_subset_primary_atdi_stratified.csv)
-- **Frozen encoder.** The archived E5 control supplies semantic-reference estimates for five benchmark scopes. [Semantic-reference comparison](results/supplemental_group_semantic_irt/random_vs_group_comparison.csv)
+- **Frozen encoder.** The frozen E5 encoder control supplies semantic-reference estimates for five benchmark scopes. [Semantic-reference comparison](results/supplemental_group_semantic_irt/random_vs_group_comparison.csv)
 
 ## Repository layout
 
 | Path | Contents |
 |---|---|
-| [`assets/`](assets/) | Vector figures and GitHub previews from the camera-ready release |
+| [`assets/`](assets/) | Camera-ready figures and the technical supplement |
 | [`src/atdi/`](src/atdi/) | Structural extraction, scoring, nested validation, Rasch fitting, and subset evaluation |
 | [`data/full/`](data/full/) | Benchmark task snapshots and public task–run outcomes |
 | [`data/canonical_v3/`](data/canonical_v3/) | Canonical task identities, features, and registry audit |
@@ -102,7 +102,7 @@ For Windows PowerShell, activate with `.venv\Scripts\Activate.ps1` and set `$env
 
 | Script | Output |
 |---|---|
-| [`120_run_dtdi_reviewer.py`](experiments/120_run_dtdi_reviewer.py) | Canonical profiles, corrected predictions, repeat-run noise, cohort analyses, provenance, templates, and subset fidelity |
+| [`120_run_dtdi_reviewer.py`](experiments/120_run_dtdi_reviewer.py) | Canonical profiles, nested-CV predictions, repeat-run noise, cohort analyses, provenance, templates, and subset fidelity |
 | [`121_score_dtdi_audit.py`](experiments/121_score_dtdi_audit.py) | Agreement and abstention metrics from two independent forms and the automatic reference generated by `120` |
 | [`123_verify_dtdi_reviewer.py`](experiments/123_verify_dtdi_reviewer.py) | Out-of-fold metric checks, group isolation, identity checks, and aggregate denominators |
 | [`124_headline_bootstrap.py`](experiments/124_headline_bootstrap.py) | Task and group bootstrap intervals from averaged out-of-fold predictions |

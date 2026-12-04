@@ -85,7 +85,7 @@ def boundary(res, out):
         r = ci[(ci.study == study) & (ci.modality == mod) & (ci.split == split)]
         return (np.nan, np.nan, np.nan) if r.empty else tuple(r[["r2", "r2_lo", "r2_hi"]].iloc[0])
 
-    fig, (a, b) = plt.subplots(2, 1, figsize=(W, 3.7), gridspec_kw=dict(height_ratios=[1.55, 1]),
+    fig, (a, b) = plt.subplots(2, 1, figsize=(W, 3.25), gridspec_kw=dict(height_ratios=[1.55, 1]),
                                sharex=True)
     x = np.arange(len(order))
     series = [("structural", "random", BLUE, "Structural, random task split", "o"),
@@ -138,7 +138,7 @@ def boundary(res, out):
 def monotonicity(res, out):
     d = pd.read_csv(res / "P0_capability_monotonicity_per_run.csv")
     d = d[d.included.astype(bool)]
-    fig, axes = plt.subplots(3, 1, figsize=(W, 2.55), sharex=True)
+    fig, axes = plt.subplots(3, 1, figsize=(W, 2.05), sharex=True)
     bins = np.linspace(-0.6, 0.6, 37)
     for ax, s, c in zip(axes, ["swebench", "agentdojo", "terminalbench"], [BLUE, ORANGE, AQUA]):
         v = d[d.scope.eq(s)].spearman.dropna()
@@ -151,7 +151,7 @@ def monotonicity(res, out):
         ax.spines["left"].set_visible(False)
     axes[-1].set_xlabel(r"Per-run Spearman $\rho$ between ATDI and task failure")
     axes[-1].set_xlim(-0.6, 0.6)
-    fig.subplots_adjust(hspace=0.55)
+    fig.subplots_adjust(hspace=0.62)
     fig.savefig(out / "fig_monotonicity_camera_ready.pdf")
     plt.close(fig)
 
