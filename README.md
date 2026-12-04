@@ -5,10 +5,6 @@
 <h1 align="center">Intrinsic or Emergent? Measuring the Explanatory Limits of Static Task Structure in LLM-Agent Benchmarks</h1>
 
 <p align="center">
-  Tian Zhang · Yiwei Xu · Juan Wang · Keyan Guo · Jinlin Fan · Bowen Xiao · Xiaoyang Xu · Dandan Ling · Hongxin Hu
-</p>
-
-<p align="center">
   <a href="https://github.com/CyberGuardianAI/atdi-structural-difficulty"><img alt="Code on GitHub" src="https://img.shields.io/badge/Code-GitHub-181717?style=flat-square&logo=github"></a>
   <img alt="AAAI 2027 camera-ready" src="https://img.shields.io/badge/AAAI%202027-Camera--ready-255fb5?style=flat-square">
   <img alt="Seven canonical benchmark snapshots" src="https://img.shields.io/badge/Benchmarks-7%20canonical-16816f?style=flat-square">
@@ -20,9 +16,7 @@
 
 ## Abstract
 
-How much of an LLM agent's task-level failure variation can we recover from the task specification before execution? We formulate this question as the **Difficulty Attribution Problem**. The **Agent Task Difficulty Index (ATDI)** maps canonical tasks to a fixed 23-field representation. Nested cross-validation measures recoverability within each representation, learner family, and run cohort. Repeat-run noise ceilings characterize the variation available for prediction.
-
-Across **13,879 canonical tasks** in seven benchmark snapshots and **102,109 observed task–run outcomes** (including validation-only VisualWebArena), group-held-out structural R² is **0.461** on AgentDojo, **−0.041** on SWE-bench Verified, and **−0.035** on Terminal-Bench 2.0. AgentDojo's structural R² falls to **0.047** after payload removal. Its cohort-adjusted Rasch target yields **0.332** under group holdout. An 88-task extraction audit measures agreement, and matched subset comparisons measure leaderboard fidelity.
+LLM-agent benchmarks are increasingly used not just to rank systems but to support claims about agent capability. Yet a benchmark outcome is jointly determined by the task specification, the execution environment, the evaluation protocol, and the agent, so identical scores can have different causes and an environment or evaluator defect can be read as a model limitation. We therefore ask whether benchmark difficulty is *intrinsic* to the task specification or *emerges* only during execution, and formulate the *Difficulty Attribution Problem*: given only a canonicalized task specification, how much task-level failure variation is recoverable before execution? ATDI (Agent Task Difficulty Index), an outcome-independent audit, maps each task to a transparent 23-field structural representation; where task-by-run outcomes exist, predictors restricted to that same representation estimate its recoverability under nested cross-validation for a stated learner family and agent cohort, read against a repeat-run noise ceiling. Across seven canonical benchmarks (13,879 tasks) and 102,109 observed task-run outcomes (including validation-only VisualWebArena), neither answer holds uniformly: recoverability is sharply regime-dependent. Under group-held-out evaluation it reaches R² of .46 on tool safety but is at or below zero on code repair (−.04) and terminal operation (−.04) despite repeat-run noise ceilings above .97, leaving substantial reliable variation unexplained by the audited static features. Three controls sharpen this boundary: removing the injection payload lowers tool-safety recoverability to .05, group-held-out evaluation lowers recoverability across most scopes, and ability-adjusted Rasch targets lower tool-safety recoverability from .461 to .332, quantifying its sensitivity to the evaluated agent cohort. The result is a pre-execution measurement layer that separates regimes admitting static proxies from those that require execution-based evaluation. Code is available at https://github.com/CyberGuardianAI/atdi-structural-difficulty.
 
 **Index terms** · LLM agents, benchmark auditing, task structure, difficulty attribution, reproducibility
 
