@@ -1,6 +1,8 @@
-# Camera-ready figures and technical supplement
+# Camera-ready paper, supplement, and figures
 
-[Technical Supplement PDF](technical_supplement.pdf) covers Sections A–O and Tables S1–S17.
+[Paper PDF](paper.pdf) · [Technical Supplement PDF](technical_supplement.pdf)
+
+The supplement covers Sections A–O and Tables S1–S17.
 
 | Paper reference | Vector PDF | Preview |
 |---|---|---|
